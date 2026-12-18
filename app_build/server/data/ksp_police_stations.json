@@ -1,0 +1,6660 @@
+{
+  "source": "OpenStreetMap / Overpass API",
+  "query": "nwr[\"amenity\"=\"police\"](bbox)",
+  "bbox": "11.5,74.0,18.6,78.6",
+  "fetchedAt": "2026-07-10T08:41:26.715Z",
+  "count": 739,
+  "stations": [
+    {
+      "osmId": "way/874566810",
+      "name": "1 Town Police Station",
+      "nameKn": null,
+      "lat": 16.738654,
+      "lon": 77.990093,
+      "operator": null,
+      "addr": "mahabubnagar"
+    },
+    {
+      "osmId": "way/867975635",
+      "name": "2 Town Mahabubnagar Police",
+      "nameKn": null,
+      "lat": 16.749926,
+      "lon": 77.999741,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4415311798",
+      "name": "abids police station",
+      "nameKn": null,
+      "lat": 17.38898,
+      "lon": 78.476139,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1447172305",
+      "name": "ABIDS Police Station",
+      "nameKn": null,
+      "lat": 17.394662,
+      "lon": 78.48521,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4436511095",
+      "name": "Abids traffic police station",
+      "nameKn": null,
+      "lat": 17.388976,
+      "lon": 78.476176,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/332907587",
+      "name": "Additional Director General of Police",
+      "nameKn": null,
+      "lat": 12.977923,
+      "lon": 77.601028,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1084382251",
+      "name": "Adugodi Police Station",
+      "nameKn": "ಅಡುಗೊಡಿ ಪೋಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.939227,
+      "lon": 77.610171,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1084382246",
+      "name": "Adugodi Traffic Police Station",
+      "nameKn": "ಅಡುಗೊಡಿ ಸಂಚಾರ ಪೋಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.941567,
+      "lon": 77.60876,
+      "operator": null,
+      "addr": "Corporation Complex,1st Floor, Hosur-Lashkar Road, Near-Vijaya Bank, Adugodi, Bangalore"
+    },
+    {
+      "osmId": "node/3612822516",
+      "name": "Aimangala Police Station",
+      "nameKn": "ಐಮಂಗಲ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 14.094595,
+      "lon": 76.534377,
+      "operator": "Karnataka Police",
+      "addr": "Aimangala"
+    },
+    {
+      "osmId": "way/460741218",
+      "name": "Ajara Police Station",
+      "nameKn": null,
+      "lat": 16.120341,
+      "lon": 74.209722,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4433881544",
+      "name": "Akluj Polic Station",
+      "nameKn": null,
+      "lat": 17.889342,
+      "lon": 75.023087,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4345627059",
+      "name": "Akluj Police Station",
+      "nameKn": null,
+      "lat": 17.891438,
+      "lon": 75.018467,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/445910863",
+      "name": "Akluj Police Station",
+      "nameKn": null,
+      "lat": 17.882992,
+      "lon": 75.018096,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4305413795",
+      "name": "Alagapuram Police station",
+      "nameKn": null,
+      "lat": 11.676995,
+      "lon": 78.142262,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8465529663",
+      "name": "Alwal Police Station",
+      "nameKn": null,
+      "lat": 17.50404,
+      "lon": 78.511667,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8835646308",
+      "name": "Amangal Police Station",
+      "nameKn": null,
+      "lat": 16.849744,
+      "lon": 78.531838,
+      "operator": null,
+      "addr": "Amangal"
+    },
+    {
+      "osmId": "node/6397536892",
+      "name": "Amasebail Police Sration",
+      "nameKn": null,
+      "lat": 13.603111,
+      "lon": 74.94862,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1152769900",
+      "name": "Amberpet Police Station",
+      "nameKn": null,
+      "lat": 17.389303,
+      "lon": 78.518244,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/357768607",
+      "name": "Amberpet Police Station",
+      "nameKn": null,
+      "lat": 17.38991,
+      "lon": 78.516741,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446290798",
+      "name": "Ammapet B 6  Police Station",
+      "nameKn": null,
+      "lat": 11.65303,
+      "lon": 78.161785,
+      "operator": null,
+      "addr": "Ammapettai Bazaar, salem"
+    },
+    {
+      "osmId": "node/4446318185",
+      "name": "Ammapet B 6  Police Station",
+      "nameKn": null,
+      "lat": 11.659002,
+      "lon": 78.18161,
+      "operator": null,
+      "addr": "Ammapettai Bazaar, salem"
+    },
+    {
+      "osmId": "way/346481825",
+      "name": "Amrutahalli Police Station",
+      "nameKn": "ಅಮೃತಹಳ್ಳಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.05693,
+      "lon": 77.59853,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8239728733",
+      "name": "Anandnagar Police Station",
+      "nameKn": null,
+      "lat": 18.2016,
+      "lon": 76.041969,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4445164494",
+      "name": "Ananthapur 3 Town Police Station",
+      "nameKn": null,
+      "lat": 14.694408,
+      "lon": 77.598128,
+      "operator": null,
+      "addr": "Indira Gandhi Nagar, Anantapur, Andhra Pradesh"
+    },
+    {
+      "osmId": "way/743349811",
+      "name": "Andhra Pradesh Special Police Force Station",
+      "nameKn": null,
+      "lat": 15.829405,
+      "lon": 78.019284,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446321544",
+      "name": "Annadanapatti B 4 Police Station",
+      "nameKn": null,
+      "lat": 11.642403,
+      "lon": 78.140478,
+      "operator": null,
+      "addr": "Annadanapatti, salem"
+    },
+    {
+      "osmId": "node/4517325389",
+      "name": "Annadhanapatti Police Station",
+      "nameKn": null,
+      "lat": 11.642212,
+      "lon": 78.145413,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8620230017",
+      "name": "Anti corruption bureau",
+      "nameKn": null,
+      "lat": 13.015648,
+      "lon": 76.105704,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/362039738",
+      "name": "AP Checkpost",
+      "nameKn": null,
+      "lat": 15.310426,
+      "lon": 77.144165,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4445669986",
+      "name": "APMC Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.88394,
+      "lon": 74.508656,
+      "operator": null,
+      "addr": "Bauxite Road, Sangameshwar Nagar, Ambedkar Nagar, belgaum"
+    },
+    {
+      "osmId": "node/2712517224",
+      "name": "APSP- 2 Betallion",
+      "nameKn": null,
+      "lat": 15.826307,
+      "lon": 78.021972,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1120328241",
+      "name": "Armed Reserve Police",
+      "nameKn": null,
+      "lat": 11.667886,
+      "lon": 78.160701,
+      "operator": "Police Dept.",
+      "addr": "Hasthampatty - Cherry Road, Salem"
+    },
+    {
+      "osmId": "node/2958259459",
+      "name": "Arsikere Rural Police Station",
+      "nameKn": "ಅರಸಿಕೆರೆ ಗ್ರಾಮಾಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.31257,
+      "lon": 76.256867,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/403473919",
+      "name": "Ashok Nagar Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ, ಅಶೋಕನಗರ",
+      "lat": 12.971632,
+      "lon": 77.610204,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/313978170",
+      "name": "Ashokpuram Police Station",
+      "nameKn": "ಅಶೋಕಪುರಂ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.289232,
+      "lon": 76.63136,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11057165392",
+      "name": "Ashtavinayak Police Station",
+      "nameKn": null,
+      "lat": 18.394021,
+      "lon": 76.567605,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6222432287",
+      "name": "Asif Nagar Traffic Police Station",
+      "nameKn": null,
+      "lat": 17.398992,
+      "lon": 78.458102,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446310229",
+      "name": "Assistant Commissioner of Police Krishnaraja Division",
+      "nameKn": null,
+      "lat": 12.292139,
+      "lon": 76.647594,
+      "operator": null,
+      "addr": "Chamundipuram, Lakshmipuram,, Mysuru"
+    },
+    {
+      "osmId": "node/4445636770",
+      "name": "Athani Police Station",
+      "nameKn": "ಅಥಣಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 16.726722,
+      "lon": 75.060221,
+      "operator": null,
+      "addr": "Opp. Karnataka Restaurant, Near Tahshildar Office, SH31,, Athani,"
+    },
+    {
+      "osmId": "node/4446325349",
+      "name": "Attayampati C 1 Police Station",
+      "nameKn": null,
+      "lat": 11.531353,
+      "lon": 78.050867,
+      "operator": null,
+      "addr": "Attayampatti, salem"
+    },
+    {
+      "osmId": "node/4209499020",
+      "name": "Avenue Road Police Chowky",
+      "nameKn": null,
+      "lat": 12.968018,
+      "lon": 77.578704,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/800495753",
+      "name": "Azhikkal Coastal Police Station",
+      "nameKn": null,
+      "lat": 11.943317,
+      "lon": 75.311292,
+      "operator": "Kerala Police",
+      "addr": "Fisheries Harbour Road"
+    },
+    {
+      "osmId": "node/2459481799",
+      "name": "Badavane Police Station",
+      "nameKn": "ಬಡಾವಣೆ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 14.464896,
+      "lon": 75.919979,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1474293182",
+      "name": "Bagalkot Police station",
+      "nameKn": "ಬಾಗಲಕೋಟೆ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 16.181251,
+      "lon": 75.691798,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1187884325",
+      "name": "Bagaluru Police Station",
+      "nameKn": null,
+      "lat": 13.140103,
+      "lon": 77.670434,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1354126975",
+      "name": "Baiyyapannahalli Police Station",
+      "nameKn": "ಬೈಯ್ಯಪ್ಪನಹಳ್ಳಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.991735,
+      "lon": 77.657343,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11722159271",
+      "name": "Bambavade Police Station",
+      "nameKn": null,
+      "lat": 16.871149,
+      "lon": 74.041624,
+      "operator": null,
+      "addr": "Bambavade"
+    },
+    {
+      "osmId": "way/1074587237",
+      "name": "Banakal Police Station",
+      "nameKn": null,
+      "lat": 13.137457,
+      "lon": 75.554538,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2123630629",
+      "name": "Banashankari Police Station",
+      "nameKn": "ಬನಶಂಕರಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.922912,
+      "lon": 77.565005,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1366656620",
+      "name": "Banaswadi Police Station",
+      "nameKn": "ಬಾಣಸವಾಡಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.019673,
+      "lon": 77.640156,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/359965195",
+      "name": "Banjara Hills Police Station",
+      "nameKn": null,
+      "lat": 17.422399,
+      "lon": 78.435741,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6444375885",
+      "name": "Bankapura Police Station",
+      "nameKn": null,
+      "lat": 14.914951,
+      "lon": 75.27079,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446353577",
+      "name": "Basaralu Police Station",
+      "nameKn": "ಬಸರಾಳು ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.705736,
+      "lon": 76.817299,
+      "operator": null,
+      "addr": "Basaralu, Mandya"
+    },
+    {
+      "osmId": "way/1330344687",
+      "name": "Basavangudi Police Station",
+      "nameKn": "ಬಸವನಗುಡಿ ಪೋಲಿಸ್ ಠಾಣೆ",
+      "lat": 12.942187,
+      "lon": 77.574333,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1458729111",
+      "name": "Basaveshwaranagar Police Station",
+      "nameKn": "ಬಸವೇಶ್ವರ ನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.985417,
+      "lon": 77.542602,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1099686778",
+      "name": "Bedakam Police Station",
+      "nameKn": null,
+      "lat": 12.468235,
+      "lon": 75.184021,
+      "operator": "government",
+      "addr": "Bedakam, munnad"
+    },
+    {
+      "osmId": "node/4369459055",
+      "name": "Begum Peth Police Station",
+      "nameKn": null,
+      "lat": 17.672316,
+      "lon": 75.908853,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/817354500",
+      "name": "Begumpet Police Station",
+      "nameKn": null,
+      "lat": 17.443961,
+      "lon": 78.474784,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/902311102",
+      "name": "Begumpet Traffic Police",
+      "nameKn": null,
+      "lat": 17.44363,
+      "lon": 78.47909,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446362789",
+      "name": "Belakavadi Police Station",
+      "nameKn": "ಬೆಳಕವಾಡಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.256518,
+      "lon": 77.122484,
+      "operator": null,
+      "addr": "Belakavadi, Mandya"
+    },
+    {
+      "osmId": "node/4445594501",
+      "name": "Belgaum Rural Police Station",
+      "nameKn": "ಗ್ರಾಮಾಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.832656,
+      "lon": 74.512293,
+      "operator": null,
+      "addr": "GSS Gogte College Rd, Vadagoan, Belagavi, Karnataka, belgaum"
+    },
+    {
+      "osmId": "way/1071262161",
+      "name": "Bellandur Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.92181,
+      "lon": 77.661588,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/610389734",
+      "name": "Bellanduru Police Station",
+      "nameKn": "ಬೆಳ್ಳಂದೂರು ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.919015,
+      "lon": 77.667964,
+      "operator": null,
+      "addr": "Sarjapur Road, PWD quarters, 1st sector, Bellandur, Bengaluru"
+    },
+    {
+      "osmId": "node/4445356402",
+      "name": "Bellanduru Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.921785,
+      "lon": 77.661631,
+      "operator": null,
+      "addr": "IBBLUR SAMUDAYA BAVANA, HSR Layout, Bengaluru"
+    },
+    {
+      "osmId": "node/3155683283",
+      "name": "Bellary Rural Police Station",
+      "nameKn": "ಬಳ್ಳಾರಿ ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.144562,
+      "lon": 76.925315,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446371191",
+      "name": "Bellur Police Station",
+      "nameKn": "ಬೆಳ್ಳೂರು ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.981437,
+      "lon": 76.735749,
+      "operator": null,
+      "addr": "Bellur, Mandya"
+    },
+    {
+      "osmId": "way/495678637",
+      "name": "BEML Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.97937,
+      "lon": 78.238688,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4447176031",
+      "name": "Bescom Vilagence Police Station",
+      "nameKn": null,
+      "lat": 15.885045,
+      "lon": 74.525456,
+      "operator": null,
+      "addr": "Shree Nagar, Belagavi, Belgaum"
+    },
+    {
+      "osmId": "way/1377007431",
+      "name": "Bharthinagar Police Station",
+      "nameKn": "ಭಾರತಿನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.991198,
+      "lon": 77.612084,
+      "operator": null,
+      "addr": "Frazer Town Police Station, Near-Mark Circle, Frazer Town, bangalore"
+    },
+    {
+      "osmId": "node/1050786517",
+      "name": "Bowenpally Police Station",
+      "nameKn": null,
+      "lat": 17.464851,
+      "lon": 78.472566,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1816331548",
+      "name": "BSK 3rd stage Police Station",
+      "nameKn": null,
+      "lat": 12.923555,
+      "lon": 77.553333,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4375271313",
+      "name": "Budhwar Peth Police Station",
+      "nameKn": null,
+      "lat": 17.682238,
+      "lon": 75.900041,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4403808703",
+      "name": "Burud Galli Police Chowki",
+      "nameKn": null,
+      "lat": 16.863006,
+      "lon": 74.564368,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4518518597",
+      "name": "Byadarahalli Police Station",
+      "nameKn": "ಬ್ಯಾಡರಹಳ್ಳಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.986768,
+      "lon": 77.491253,
+      "operator": null,
+      "addr": "Magadi Road"
+    },
+    {
+      "osmId": "node/6398561009",
+      "name": "Byndoor Police Station.",
+      "nameKn": null,
+      "lat": 13.867303,
+      "lon": 74.626801,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/12564674797",
+      "name": "C-1 Bargur Police Station",
+      "nameKn": null,
+      "lat": 12.543297,
+      "lon": 78.354871,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4445609610",
+      "name": "Camp Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.854833,
+      "lon": 74.504201,
+      "operator": null,
+      "addr": "High St, Camp, Belagavi, Karnataka, belgaum"
+    },
+    {
+      "osmId": "way/430545520",
+      "name": "Canacona Police Station",
+      "nameKn": null,
+      "lat": 15.006278,
+      "lon": 74.058091,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1430795262",
+      "name": "CEN Police Station",
+      "nameKn": null,
+      "lat": 13.134436,
+      "lon": 78.171589,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/166769940",
+      "name": "Central Police Station",
+      "nameKn": "ಕೇಂದ್ರಿಯ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.96013,
+      "lon": 77.572062,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2181370022",
+      "name": "Chaderghat Police Station",
+      "nameKn": null,
+      "lat": 17.377938,
+      "lon": 78.49173,
+      "operator": "Hyderbad City Police",
+      "addr": "Hyderabad"
+    },
+    {
+      "osmId": "node/1789726678",
+      "name": "Chamarajapet Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.960477,
+      "lon": 77.56432,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/355910219",
+      "name": "Chanda Nagar Police Station",
+      "nameKn": null,
+      "lat": 17.496203,
+      "lon": 78.324924,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11917792343",
+      "name": "Chandra Layout Police Station",
+      "nameKn": null,
+      "lat": 12.958931,
+      "lon": 77.528382,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/361383369",
+      "name": "Check Post",
+      "nameKn": null,
+      "lat": 12.476988,
+      "lon": 74.994015,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4444115045",
+      "name": "Chennamanakere Achukattu Police Station",
+      "nameKn": "ಚೆನ್ನಮ್ಮಕೆರೆ ಅಚ್ಚುಕಟ್ಟು",
+      "lat": 12.930133,
+      "lon": 77.560604,
+      "operator": null,
+      "addr": "8th Cross Rd, Vidyapeeta Layout, Banashankari 3rd Stage, Bengaluru"
+    },
+    {
+      "osmId": "way/1502729412",
+      "name": "chikkanayakanahalli police station",
+      "nameKn": null,
+      "lat": 13.414708,
+      "lon": 76.621248,
+      "operator": "state karnataka police",
+      "addr": null
+    },
+    {
+      "osmId": "node/2016154125",
+      "name": "Chikkapete Police Station",
+      "nameKn": "ಚಿಕ್ಕಪೇಟೆ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.970701,
+      "lon": 77.573639,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6765562764",
+      "name": "Chilkalguda Police Station",
+      "nameKn": null,
+      "lat": 17.430311,
+      "lon": 78.513215,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3802231906",
+      "name": "Chombala Police Station , Kunjippalli",
+      "nameKn": null,
+      "lat": 11.678468,
+      "lon": 75.552394,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/208827412",
+      "name": "CID Office",
+      "nameKn": null,
+      "lat": 12.981421,
+      "lon": 77.585536,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2482233285",
+      "name": "Circle Police Inspector Office",
+      "nameKn": null,
+      "lat": 16.746461,
+      "lon": 77.13163,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1084735142",
+      "name": "City Armed Reserve North",
+      "nameKn": null,
+      "lat": 13.075302,
+      "lon": 77.635601,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2354824532",
+      "name": "City Police Station",
+      "nameKn": "ನಗರದ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.305313,
+      "lon": 76.290409,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2473698430",
+      "name": "City Police Station",
+      "nameKn": "ನಗರ ಪೋಲಿಸ್ ಠಾಣೆ",
+      "lat": 13.637085,
+      "lon": 74.688914,
+      "operator": null,
+      "addr": "Kundapura"
+    },
+    {
+      "osmId": "node/3270074161",
+      "name": "City Police Station",
+      "nameKn": "ನಗರದ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.940878,
+      "lon": 75.782302,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/904360020",
+      "name": "Coast Police Station,Azhithala",
+      "nameKn": null,
+      "lat": 11.571089,
+      "lon": 75.587983,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1092277604",
+      "name": "Coastal Police Station",
+      "nameKn": null,
+      "lat": 12.203915,
+      "lon": 75.12128,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1474302941",
+      "name": "Commercial Street Police Station",
+      "nameKn": "ಕಮರ್ಷಿಯಲ್ ರಸ್ತೆ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.98257,
+      "lon": 77.607098,
+      "operator": null,
+      "addr": "Commercial Street, Bangalore"
+    },
+    {
+      "osmId": "way/782014100",
+      "name": "Commisioner of Police",
+      "nameKn": null,
+      "lat": 12.984479,
+      "lon": 77.59464,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1806966026",
+      "name": "Cottenpet Police Station",
+      "nameKn": null,
+      "lat": 12.968092,
+      "lon": 77.570094,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6398553874",
+      "name": "CPI Office, Byndoor",
+      "nameKn": null,
+      "lat": 13.867275,
+      "lon": 74.626441,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1083002670",
+      "name": "Crime Branch CID Office, kambalakkad",
+      "nameKn": null,
+      "lat": 11.676945,
+      "lon": 76.074699,
+      "operator": "Government",
+      "addr": null
+    },
+    {
+      "osmId": "node/8415162917",
+      "name": "Crime Police Station",
+      "nameKn": null,
+      "lat": 13.009268,
+      "lon": 76.108388,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/428843493",
+      "name": "Cubbon Park Police Station",
+      "nameKn": "ಕಬ್ಬನ್ ಪಾರ್ಕ್ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.97624,
+      "lon": 77.598346,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/12670396699",
+      "name": "Cubbon Park Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.976005,
+      "lon": 77.598112,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1379878757",
+      "name": "Cuncolim Police Station",
+      "nameKn": null,
+      "lat": 15.168607,
+      "lon": 74.010341,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/779937041",
+      "name": "Curchorem Police Station",
+      "nameKn": null,
+      "lat": 15.260969,
+      "lon": 74.107274,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/782014099",
+      "name": "Cyber Crime Police Station",
+      "nameKn": null,
+      "lat": 12.984089,
+      "lon": 77.594723,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1076054321",
+      "name": "Cyber Crime Police Station",
+      "nameKn": null,
+      "lat": 12.306913,
+      "lon": 76.665455,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13381419281",
+      "name": "Cybercrime Police Station",
+      "nameKn": null,
+      "lat": 12.990375,
+      "lon": 77.592951,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5151320244",
+      "name": "Daund Railway Police Station",
+      "nameKn": null,
+      "lat": 18.463083,
+      "lon": 74.580982,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1839779207",
+      "name": "Davanagere Traffic Police Station",
+      "nameKn": "ದಾವಣಗೆರೆ ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 14.460481,
+      "lon": 75.931025,
+      "operator": "Karnataka State Police",
+      "addr": "P B Road, Davanagere"
+    },
+    {
+      "osmId": "node/295766640",
+      "name": "DCP Bangalore North Traffic Police",
+      "nameKn": null,
+      "lat": 13.018197,
+      "lon": 77.558167,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8386245837",
+      "name": "Dcp Office East Zone Amberpet",
+      "nameKn": null,
+      "lat": 17.386332,
+      "lon": 78.516959,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4322649892",
+      "name": "Denkanikottai Police Station",
+      "nameKn": null,
+      "lat": 12.520897,
+      "lon": 77.790337,
+      "operator": null,
+      "addr": "GHS SCHOOL ROAD"
+    },
+    {
+      "osmId": "way/1081215245",
+      "name": "Department of Prisons & Correctional Services",
+      "nameKn": null,
+      "lat": 12.980265,
+      "lon": 77.581507,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/626897029",
+      "name": "Deputy Commissioner of Police Office (South Zone)",
+      "nameKn": null,
+      "lat": 17.367155,
+      "lon": 78.479458,
+      "operator": "Hyderbad City Police",
+      "addr": "Hyderabad"
+    },
+    {
+      "osmId": "node/2430121060",
+      "name": "Deputy superintendent of Police, Hampi",
+      "nameKn": null,
+      "lat": 15.30928,
+      "lon": 76.475971,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1638083577",
+      "name": "Devaraja Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.314282,
+      "lon": 76.65678,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446242238",
+      "name": "Devaraja Police Station",
+      "nameKn": "ದೇವರಾಜ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.312919,
+      "lon": 76.649472,
+      "operator": null,
+      "addr": "Dhanvantri Road, Mysuru"
+    },
+    {
+      "osmId": "node/8233216759",
+      "name": "Dharoor police station",
+      "nameKn": null,
+      "lat": 16.317208,
+      "lon": 77.69882,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/408258886",
+      "name": "Dharwad Rural Police Station",
+      "nameKn": "ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.471961,
+      "lon": 74.98935,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2315624156",
+      "name": "Dharwad Town Police Station",
+      "nameKn": null,
+      "lat": 15.459427,
+      "lon": 75.011625,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2902373406",
+      "name": "District Armed Reserve Force",
+      "nameKn": null,
+      "lat": 12.944372,
+      "lon": 78.249238,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1098993859",
+      "name": "District Police Camp Office",
+      "nameKn": null,
+      "lat": 11.549703,
+      "lon": 75.601191,
+      "operator": "Kerala Police",
+      "addr": null
+    },
+    {
+      "osmId": "way/278779376",
+      "name": "District Police Head Quaters",
+      "nameKn": null,
+      "lat": 16.749331,
+      "lon": 77.989485,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/10110750731",
+      "name": "District Police Office Wayand",
+      "nameKn": null,
+      "lat": 11.629615,
+      "lon": 76.085831,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1202598212",
+      "name": "DJ Halli Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.011415,
+      "lon": 77.613093,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6444918888",
+      "name": "Dobbespet Police Station",
+      "nameKn": null,
+      "lat": 13.230746,
+      "lon": 77.242546,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/359373295",
+      "name": "DRP Parade Grounds",
+      "nameKn": null,
+      "lat": 15.148426,
+      "lon": 76.934125,
+      "operator": "GoK",
+      "addr": null
+    },
+    {
+      "osmId": "node/7244140125",
+      "name": "DSP office",
+      "nameKn": null,
+      "lat": 17.529657,
+      "lon": 78.26497,
+      "operator": null,
+      "addr": "patancheru"
+    },
+    {
+      "osmId": "node/4446451918",
+      "name": "Dudda Police Station",
+      "nameKn": "ದುದ್ದ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.086133,
+      "lon": 76.20476,
+      "operator": null,
+      "addr": "Chikkanayakanahalli, Hassan"
+    },
+    {
+      "osmId": "node/12870553637",
+      "name": "DySP Office",
+      "nameKn": null,
+      "lat": 15.032034,
+      "lon": 75.921756,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/257315246",
+      "name": "DySP Office",
+      "nameKn": null,
+      "lat": 11.79515,
+      "lon": 76.004199,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/459436210",
+      "name": "Electronics City Police Station",
+      "nameKn": null,
+      "lat": 12.839963,
+      "lon": 77.663139,
+      "operator": null,
+      "addr": "6th Cross Road, Bangalore"
+    },
+    {
+      "osmId": "node/4447380551",
+      "name": "Electronics City Traffic Police Station",
+      "nameKn": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಸಿಟಿ ಆರಕ್ಷಕ",
+      "lat": 12.839429,
+      "lon": 77.661459,
+      "operator": null,
+      "addr": "Electronics City Phase 1, Electronics City,near wipro, Bangalore"
+    },
+    {
+      "osmId": "node/3368273815",
+      "name": "Extension Police Station",
+      "nameKn": "ಬಡಾವನೆ  ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 13.006974,
+      "lon": 76.113668,
+      "operator": null,
+      "addr": "hassan"
+    },
+    {
+      "osmId": "way/626328382",
+      "name": "Gachibowli Police station",
+      "nameKn": null,
+      "lat": 17.443513,
+      "lon": 78.353765,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5405055430",
+      "name": "Gachibowli traffic police station",
+      "nameKn": null,
+      "lat": 17.445855,
+      "lon": 78.351994,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/456572816",
+      "name": "Gadhinglaj Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 16.223493,
+      "lon": 74.347831,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8855461018",
+      "name": "Gandhi Chowk Police station",
+      "nameKn": null,
+      "lat": 18.399925,
+      "lon": 76.578086,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4599639594",
+      "name": "Gandhi Chowk Police Station",
+      "nameKn": null,
+      "lat": 16.841213,
+      "lon": 74.637259,
+      "operator": null,
+      "addr": "Miraj MIDC Kupwad Road"
+    },
+    {
+      "osmId": "way/350778349",
+      "name": "Gandhi Nagar Police Station",
+      "nameKn": "ಗಾಂಧಿನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.145257,
+      "lon": 76.930783,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/414068081",
+      "name": "Gandhinagara Police Station",
+      "nameKn": "ಗಾಂಧಿನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.336942,
+      "lon": 77.09697,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/628639504",
+      "name": "Gangammagudi Police Station",
+      "nameKn": "ಗಂಗಮ್ಮಗುಡಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.072097,
+      "lon": 77.530192,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6397536890",
+      "name": "Gangolli Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ ಗಂಗೊಳ್ಳಿ",
+      "lat": 13.686743,
+      "lon": 74.660641,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8919834458",
+      "name": "Gauribidanur Rural Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.601467,
+      "lon": 77.508348,
+      "operator": null,
+      "addr": "Gauribidanur"
+    },
+    {
+      "osmId": "node/8919834457",
+      "name": "Gauribidanur Town Police Station",
+      "nameKn": null,
+      "lat": 13.608285,
+      "lon": 77.51993,
+      "operator": "Karnataka Home Minstry. Govt of Karnataka",
+      "addr": "Gauribidanur"
+    },
+    {
+      "osmId": "node/953626886",
+      "name": "Girinagar Police Station",
+      "nameKn": "ಗಿರಿನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.935917,
+      "lon": 77.543968,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2326585098",
+      "name": "Gokul Road Police Station",
+      "nameKn": "ಗೋಕುಲ ರಸ್ತೆ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.350875,
+      "lon": 75.114308,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/10968036587",
+      "name": "Government Railway Police Station",
+      "nameKn": null,
+      "lat": 11.67122,
+      "lon": 78.113029,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/768555312",
+      "name": "Gubbi Police Station",
+      "nameKn": "ಗುಬ್ಬಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.309456,
+      "lon": 76.948541,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4326519017",
+      "name": "Guruwar Peth Polic Chowki",
+      "nameKn": null,
+      "lat": 16.821265,
+      "lon": 74.648595,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/133370849",
+      "name": "Hagari Bommanahalli Police station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ, ಹಗರಿ ಬೊಮ್ಮನಹಳ್ಳಿ",
+      "lat": 15.053017,
+      "lon": 76.20968,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/346857854",
+      "name": "HAL Police Station",
+      "nameKn": null,
+      "lat": 12.955069,
+      "lon": 77.682808,
+      "operator": "Bangalore City Police",
+      "addr": null
+    },
+    {
+      "osmId": "node/4447398385",
+      "name": "HAL Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.958801,
+      "lon": 77.667509,
+      "operator": null,
+      "addr": "HAL Employees Quarters,Old Airport Road, Near HAL Post Office,Reddypalya, Bengalore"
+    },
+    {
+      "osmId": "way/208827398",
+      "name": "Halasuru Gate Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.966542,
+      "lon": 77.587016,
+      "operator": null,
+      "addr": "Cubbon Park Road, Opposite-BBMP Office, Cubbonpet,, Bangalore"
+    },
+    {
+      "osmId": "way/369295553",
+      "name": "Halasuru Police Station",
+      "nameKn": "ಹಲಸೂರು ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.974781,
+      "lon": 77.625278,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/977478701",
+      "name": "Hampi Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.334194,
+      "lon": 76.465809,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/977478679",
+      "name": "Hampi Traffic Police",
+      "nameKn": "ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 15.334042,
+      "lon": 76.466621,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2316646646",
+      "name": "Hanagalla Police Station",
+      "nameKn": "ಹಾನಗಲ್ಲ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 14.771571,
+      "lon": 75.125273,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13690950857",
+      "name": "Hariharapura Police Station",
+      "nameKn": "ಹರಿಹರಪುರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 13.521166,
+      "lon": 75.300211,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1466742314",
+      "name": "Harohalli Police station",
+      "nameKn": "ಹಾರೋಹಳ್ಳಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.680494,
+      "lon": 77.469343,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446333993",
+      "name": "Hastampatti B 7 Police Station",
+      "nameKn": null,
+      "lat": 11.677809,
+      "lon": 78.16458,
+      "operator": null,
+      "addr": "Hastampatti, Salem"
+    },
+    {
+      "osmId": "node/4460123686",
+      "name": "Haveri Police Station",
+      "nameKn": "ಹಾವೆರಿ ಪೊಲಿಸು",
+      "lat": 14.792953,
+      "lon": 75.396514,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/283650908",
+      "name": "Hebbagodi Police Station",
+      "nameKn": "ಹೆಬ್ಬಗೋಡಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.826365,
+      "lon": 77.682085,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1299725537",
+      "name": "Hebbal Police Station",
+      "nameKn": "ಹೆಬ್ಬಾಳ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.038619,
+      "lon": 77.589624,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/12909734196",
+      "name": "Hebbal Traffic Police Station",
+      "nameKn": null,
+      "lat": 13.042419,
+      "lon": 77.589307,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1828318191",
+      "name": "Hebri Police Station",
+      "nameKn": "ಹೆಬ್ರಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.458739,
+      "lon": 74.989894,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4517325189",
+      "name": "Help Booth",
+      "nameKn": null,
+      "lat": 11.618796,
+      "lon": 78.144628,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2475357989",
+      "name": "Hennur Police Station",
+      "nameKn": "ಹೆಣ್ಣೂರು ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.02377,
+      "lon": 77.645771,
+      "operator": null,
+      "addr": "Outer Ring Road, Babusabpalya, Hennur"
+    },
+    {
+      "osmId": "way/1351244014",
+      "name": "Hennur Traffic Police Station",
+      "nameKn": "ಹೆನ್ನೂರು ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 13.070633,
+      "lon": 77.636367,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/775169696",
+      "name": "High Grounds Police Station",
+      "nameKn": "ಹೈಗ್ರೌಂಡ್ಸ್ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.990059,
+      "lon": 77.592724,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5229482744",
+      "name": "High Grounds Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.98489,
+      "lon": 77.582891,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11513329556",
+      "name": "Highway Police",
+      "nameKn": null,
+      "lat": 18.227389,
+      "lon": 74.816279,
+      "operator": null,
+      "addr": "Pune Solapur Highway, Dalaj No. 1"
+    },
+    {
+      "osmId": "way/462554780",
+      "name": "Highway Police Station",
+      "nameKn": null,
+      "lat": 16.660754,
+      "lon": 74.267646,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6397537186",
+      "name": "Hosangadi Check Post",
+      "nameKn": null,
+      "lat": 13.707203,
+      "lon": 74.961789,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2344410073",
+      "name": "Hosur Town Police Station",
+      "nameKn": null,
+      "lat": 12.726755,
+      "lon": 77.827283,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/610388969",
+      "name": "HSR Police station",
+      "nameKn": "ಎಚ್ಎಸ್ಆರ್ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.920177,
+      "lon": 77.651303,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/10688149980",
+      "name": "HUDCO Police Station",
+      "nameKn": null,
+      "lat": 12.725805,
+      "lon": 77.857972,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3368443586",
+      "name": "Hukkeri Police Station",
+      "nameKn": "ಹುಕ್ಕೇರಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 16.237578,
+      "lon": 74.605044,
+      "operator": "Government",
+      "addr": "Hukkeri"
+    },
+    {
+      "osmId": "node/1918889488",
+      "name": "Hulimavu Police Station",
+      "nameKn": "ಹುಳಿಮಾವು ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.87667,
+      "lon": 77.600042,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4443656796",
+      "name": "Hulimavu Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.856575,
+      "lon": 77.588978,
+      "operator": null,
+      "addr": "Gottigere Tank Bund Road, Banglore"
+    },
+    {
+      "osmId": "node/2174747678",
+      "name": "Humayun Nagar Police Station",
+      "nameKn": null,
+      "lat": 17.39555,
+      "lon": 78.442229,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2844053292",
+      "name": "Humnabad Police Station",
+      "nameKn": "ಹುಮನಾಬಾದ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 17.772091,
+      "lon": 77.123538,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2495118980",
+      "name": "Hutti Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ ಹಟ್ಟಿ",
+      "lat": 16.194643,
+      "lon": 76.655595,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/443546695",
+      "name": "I.T.I Police Station",
+      "nameKn": null,
+      "lat": 17.643673,
+      "lon": 75.898633,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/532712916",
+      "name": "IG Office",
+      "nameKn": null,
+      "lat": 11.873157,
+      "lon": 75.370527,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13260891029",
+      "name": "II Town police station",
+      "nameKn": null,
+      "lat": 15.622047,
+      "lon": 77.275897,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/844462412",
+      "name": "Indira Nagar Police Station",
+      "nameKn": "ಇಂದಿರಾನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.983019,
+      "lon": 77.638411,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1500601533",
+      "name": "Indiranagar Traffic Police Station",
+      "nameKn": "ಇಂದಿರಾನಗರ ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.967409,
+      "lon": 77.655901,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3369937900",
+      "name": "Indiranagar Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.978243,
+      "lon": 77.640427,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/309716699",
+      "name": "Inter State Border Check Post",
+      "nameKn": null,
+      "lat": 17.448104,
+      "lon": 75.849553,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1474435854",
+      "name": "Irritty Police Station",
+      "nameKn": null,
+      "lat": 11.995342,
+      "lon": 75.679849,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/458423728",
+      "name": "Islampur Police Station",
+      "nameKn": null,
+      "lat": 17.051735,
+      "lon": 74.269906,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4101097589",
+      "name": "J J R Nagar Police station",
+      "nameKn": null,
+      "lat": 12.964359,
+      "lon": 77.555159,
+      "operator": null,
+      "addr": "Hosahalli Main Road"
+    },
+    {
+      "osmId": "node/13436981509",
+      "name": "Jagadgirigutta Police Station",
+      "nameKn": null,
+      "lat": 17.506386,
+      "lon": 78.422701,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/521144416",
+      "name": "Jalahalli Police Station",
+      "nameKn": "ಜಾಲಹಳ್ಳಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.048648,
+      "lon": 77.549567,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1673638063",
+      "name": "Jat Police Station",
+      "nameKn": null,
+      "lat": 17.050249,
+      "lon": 75.208504,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3847423872",
+      "name": "Jayalakshamipuram Police Station",
+      "nameKn": "ಜಯಲಕ್ಷ್ಮಿಪುರಂ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.323573,
+      "lon": 76.612874,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/303925790",
+      "name": "Jayanagar 4th Block Police Station",
+      "nameKn": "ಜಯನಗರ ನಾಲ್ಕನೇ ಹಂತ ಪೋಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.928565,
+      "lon": 77.581366,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5862563586",
+      "name": "JC Nagara Police Station",
+      "nameKn": "ಜೆಸಿ ನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.005717,
+      "lon": 77.593412,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7117645185",
+      "name": "Jeedimetla Police Station",
+      "nameKn": null,
+      "lat": 17.50919,
+      "lon": 78.448492,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/940525605",
+      "name": "Jeevan Bhima Nagar Police Station",
+      "nameKn": "ಜೀವನ ಭೀಮ ನಗರ",
+      "lat": 12.967771,
+      "lon": 77.655694,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5151038902",
+      "name": "Jejuri Police Line",
+      "nameKn": null,
+      "lat": 18.278302,
+      "lon": 74.16355,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5151038075",
+      "name": "Jejuri Police Station",
+      "nameKn": null,
+      "lat": 18.277555,
+      "lon": 74.163087,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/347236620",
+      "name": "JP Nagar Police Station",
+      "nameKn": "ಜಯಪ್ರಕಾಶ ನಗರ ಆರಕ್ಷಕ ಟಾಣೆ",
+      "lat": 12.911851,
+      "lon": 77.587541,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1375555224",
+      "name": "Juna Rajawada Police Station",
+      "nameKn": null,
+      "lat": 16.694502,
+      "lon": 74.223529,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446391955",
+      "name": "K M Doddi Police Station",
+      "nameKn": null,
+      "lat": 12.489243,
+      "lon": 77.035245,
+      "operator": null,
+      "addr": "K M Doddi, Mandya"
+    },
+    {
+      "osmId": "way/1254511632",
+      "name": "K R Police station",
+      "nameKn": "ಕೆ ಆರ್ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.297784,
+      "lon": 76.650543,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1219767614",
+      "name": "K.S.R.P. 2nd Battalion",
+      "nameKn": null,
+      "lat": 15.792122,
+      "lon": 74.467502,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1784418715",
+      "name": "K.T.J Nagar Police Station",
+      "nameKn": null,
+      "lat": 14.454097,
+      "lon": 75.924677,
+      "operator": null,
+      "addr": "Davanagere"
+    },
+    {
+      "osmId": "node/6822126543",
+      "name": "Kachiguda Traffic Police Station",
+      "nameKn": null,
+      "lat": 17.382365,
+      "lon": 78.493562,
+      "operator": "Hyderbad City Police",
+      "addr": null
+    },
+    {
+      "osmId": "node/1760597606",
+      "name": "Kadri Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ, ಕದ್ರಿ",
+      "lat": 12.890283,
+      "lon": 74.852674,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1497217077",
+      "name": "Kadugodi Police Station",
+      "nameKn": "ಕಾಡುಗೋಡಿ ಆರಕ್ಷಕ ಟಾಣೆ",
+      "lat": 12.995384,
+      "lon": 77.757468,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1416675135",
+      "name": "Kadugondanahalli Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ ಕಾಡುಗೊಂಡನಹಳ್ಳಿ",
+      "lat": 13.019412,
+      "lon": 77.619238,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1416675134",
+      "name": "Kadugondanahalli Traffic Police Station",
+      "nameKn": "ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 13.019814,
+      "lon": 77.619254,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1334211047",
+      "name": "Kagal Police Station",
+      "nameKn": null,
+      "lat": 16.575969,
+      "lon": 74.314575,
+      "operator": null,
+      "addr": "Bazar Line Road, Kagal"
+    },
+    {
+      "osmId": "node/4636471341",
+      "name": "Kaggalipura Police Station",
+      "nameKn": "ಕಗ್ಗಲಿಪುರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.80143,
+      "lon": 77.508513,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2753051751",
+      "name": "Kamalapura Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.30589,
+      "lon": 76.473718,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1455423944",
+      "name": "Kanchanbagh Police Station",
+      "nameKn": null,
+      "lat": 17.333689,
+      "lon": 78.508301,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446337753",
+      "name": "Kannankurichi B 8 Police Station",
+      "nameKn": null,
+      "lat": 11.696746,
+      "lon": 78.176976,
+      "operator": null,
+      "addr": "Kannankurichi, Salem"
+    },
+    {
+      "osmId": "way/841300015",
+      "name": "Kannur Police Quarters",
+      "nameKn": null,
+      "lat": 11.878162,
+      "lon": 75.367646,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446489629",
+      "name": "Karatagi Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.600629,
+      "lon": 76.658014,
+      "operator": null,
+      "addr": "Koppal, Karatagi"
+    },
+    {
+      "osmId": "way/1326222905",
+      "name": "Karjat Police Station",
+      "nameKn": null,
+      "lat": 18.557889,
+      "lon": 75.00751,
+      "operator": null,
+      "addr": "Karjat-Mirajgaon Road, Karjat"
+    },
+    {
+      "osmId": "node/8739653947",
+      "name": "Karkhana Police Station",
+      "nameKn": null,
+      "lat": 17.458988,
+      "lon": 78.500045,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/889682550",
+      "name": "Karkhana Traffic Police Station",
+      "nameKn": null,
+      "lat": 17.461824,
+      "lon": 78.500461,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3476877518",
+      "name": "Karnataka State Reserve Police",
+      "nameKn": null,
+      "lat": 12.969131,
+      "lon": 77.616865,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1013647313",
+      "name": "Kasargod Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.508519,
+      "lon": 74.992378,
+      "operator": "Kerala Police",
+      "addr": null
+    },
+    {
+      "osmId": "node/11248318176",
+      "name": "Kengeri Police Station",
+      "nameKn": null,
+      "lat": 12.910491,
+      "lon": 77.481543,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/954814679",
+      "name": "Kerala Armed Police IV Batalion",
+      "nameKn": null,
+      "lat": 11.986703,
+      "lon": 75.371593,
+      "operator": "Kerala Police",
+      "addr": null
+    },
+    {
+      "osmId": "node/13324226368",
+      "name": "Kerala Railway Police Kannur",
+      "nameKn": null,
+      "lat": 11.871166,
+      "lon": 75.368436,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4445649977",
+      "name": "Khade Bazar Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.857455,
+      "lon": 74.513717,
+      "operator": null,
+      "addr": "Narvekar Galli, Khade Bazar, Raviwar Peth, Belagavi,, belgaum"
+    },
+    {
+      "osmId": "node/4446341974",
+      "name": "Kitchipalayam B 5 Police Station",
+      "nameKn": null,
+      "lat": 11.647253,
+      "lon": 78.170258,
+      "operator": null,
+      "addr": "Kitchipalayam, Kurumenkadu, salem"
+    },
+    {
+      "osmId": "node/7180341276",
+      "name": "Kodangal police station",
+      "nameKn": null,
+      "lat": 17.107999,
+      "lon": 77.626128,
+      "operator": null,
+      "addr": "Kodangal police station, Kodangal, Telangana 509338"
+    },
+    {
+      "osmId": "node/2340693281",
+      "name": "Kodigehalli Police Station",
+      "nameKn": "ಕೊಡಿಗೇಹಳ್ಳಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.062197,
+      "lon": 77.574109,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1421788558",
+      "name": "kodoli police station",
+      "nameKn": null,
+      "lat": 16.863507,
+      "lon": 74.185604,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1176579523",
+      "name": "Konanakunte Police Station",
+      "nameKn": "ಕೋಣನಕುಂಟೆ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.883835,
+      "lon": 77.566363,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1895796754",
+      "name": "Konandur Police Station",
+      "nameKn": "ಕೋಣಂದೂರು ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.810674,
+      "lon": 75.247492,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1099882755",
+      "name": "Koramangala Police Station",
+      "nameKn": "ಕೋರಮಂಗಲ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.941098,
+      "lon": 77.621411,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11968585747",
+      "name": "Kota Police Station",
+      "nameKn": "ಕೋಟ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 13.527907,
+      "lon": 74.704565,
+      "operator": null,
+      "addr": "Kota"
+    },
+    {
+      "osmId": "node/4446987758",
+      "name": "Kothakota Police Station",
+      "nameKn": null,
+      "lat": 16.363335,
+      "lon": 77.945297,
+      "operator": null,
+      "addr": "Addakal, Telangana"
+    },
+    {
+      "osmId": "way/537716165",
+      "name": "Kothanur Police Station",
+      "nameKn": "ಕೊತನೂರು ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.055514,
+      "lon": 77.646326,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/849388793",
+      "name": "KPHB Police Station",
+      "nameKn": null,
+      "lat": 17.49674,
+      "lon": 78.3957,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/997867402",
+      "name": "KR Puram Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.008633,
+      "lon": 77.693206,
+      "operator": null,
+      "addr": "New Police Station Road, Bangalore"
+    },
+    {
+      "osmId": "way/1443406415",
+      "name": "KR Puram Traffic Police Station",
+      "nameKn": "ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 13.007872,
+      "lon": 77.693817,
+      "operator": null,
+      "addr": "Old Madras Road, K.R Puram, Bangalore"
+    },
+    {
+      "osmId": "node/1843611471",
+      "name": "Krishna Rajendra Market Police Station",
+      "nameKn": null,
+      "lat": 12.96494,
+      "lon": 77.576188,
+      "operator": null,
+      "addr": "Sultan Road"
+    },
+    {
+      "osmId": "node/1911051522",
+      "name": "Krishnagiri Taluk office, fire station, Police station",
+      "nameKn": null,
+      "lat": 12.525454,
+      "lon": 78.217182,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2561089945",
+      "name": "Krishnarajasagara Police Station",
+      "nameKn": "ಕೃಷ್ಣರಾಜಸಾಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.406909,
+      "lon": 76.572806,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6454071385",
+      "name": "Kumarapattanam ps",
+      "nameKn": null,
+      "lat": 14.521205,
+      "lon": 75.786469,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1148268346",
+      "name": "Kumaraswamy Layout Police Station",
+      "nameKn": "ಕುಮಾರಸ್ವಾಮಿ ಲೇಔಟ್ ಪೋಲಿಸ್ ಸ್ಟೇಶನ್",
+      "lat": 12.905094,
+      "lon": 77.562955,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1050574678",
+      "name": "Kumbalagodu Police Station",
+      "nameKn": null,
+      "lat": 12.884217,
+      "lon": 77.449857,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6397536885",
+      "name": "Kundapura Rural PS",
+      "nameKn": null,
+      "lat": 13.574157,
+      "lon": 74.772648,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/618736886",
+      "name": "Kurnool Rural Office Circle",
+      "nameKn": null,
+      "lat": 15.816552,
+      "lon": 78.04033,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/10279507198",
+      "name": "Kushaiguda Police station",
+      "nameKn": null,
+      "lat": 17.472752,
+      "lon": 78.570848,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11758684231",
+      "name": "Kutta Police Station",
+      "nameKn": null,
+      "lat": 11.968763,
+      "lon": 76.050786,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/533496075",
+      "name": "Kuvempunagara Police Station",
+      "nameKn": "ಕುವೆಂಪುನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.2863,
+      "lon": 76.619216,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/360123279",
+      "name": "Lakshmipuram Police Station",
+      "nameKn": "ಲಕ್ಷ್ಮಿಪುರಂ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.297635,
+      "lon": 76.642694,
+      "operator": null,
+      "addr": "Jhansi Lakshmibai Road, Mysuru"
+    },
+    {
+      "osmId": "node/11210591743",
+      "name": "Latur Gramin Police Station",
+      "nameKn": null,
+      "lat": 18.398387,
+      "lon": 76.602248,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/541332070",
+      "name": "Laxmipuram Police Station",
+      "nameKn": "ಲಕ್ಷ್ಮಿಪುರಂ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.297647,
+      "lon": 76.642824,
+      "operator": null,
+      "addr": "Mysuru"
+    },
+    {
+      "osmId": "way/472463084",
+      "name": "Laxmipuri Police Station",
+      "nameKn": null,
+      "lat": 16.698725,
+      "lon": 74.227632,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2429894183",
+      "name": "LB Nagar Police Station",
+      "nameKn": null,
+      "lat": 17.346778,
+      "lon": 78.551573,
+      "operator": null,
+      "addr": "Hyderabad"
+    },
+    {
+      "osmId": "way/301679812",
+      "name": "Lokayuktha Police",
+      "nameKn": "ಲೋಕಾಯುಕ್ತ",
+      "lat": 16.747668,
+      "lon": 77.128538,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446363128",
+      "name": "Madanapalli 1 Town Police Station",
+      "nameKn": null,
+      "lat": 13.556123,
+      "lon": 78.496941,
+      "operator": null,
+      "addr": "P and T Colony, Madanapalle, Chittoor"
+    },
+    {
+      "osmId": "node/4446366045",
+      "name": "Madanapalli 2 Town Police Station",
+      "nameKn": null,
+      "lat": 13.557997,
+      "lon": 78.509053,
+      "operator": null,
+      "addr": "CTM Road, Near RTC Bus Stand,P and T Colony, Madanapalle, Chittoor"
+    },
+    {
+      "osmId": "node/4796532123",
+      "name": "Madannapet police station",
+      "nameKn": null,
+      "lat": 17.358641,
+      "lon": 78.501053,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446413532",
+      "name": "Maddur Police Station",
+      "nameKn": "ಮದ್ದೂರು ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.587151,
+      "lon": 77.041699,
+      "operator": null,
+      "addr": "Bangalore-Mysore Road, Madduru"
+    },
+    {
+      "osmId": "node/349257371",
+      "name": "Madhapur Police Station",
+      "nameKn": null,
+      "lat": 17.439873,
+      "lon": 78.396074,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2713928610",
+      "name": "Madhapur Police Station",
+      "nameKn": null,
+      "lat": 17.439398,
+      "lon": 78.39589,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13308035368",
+      "name": "Madhapur traffic police booth Cyberabad",
+      "nameKn": null,
+      "lat": 17.451349,
+      "lon": 78.38089,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/100575811",
+      "name": "Madikeri Town Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ, ಮಡಿಕೆರಿ",
+      "lat": 12.420969,
+      "lon": 75.740446,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/348457970",
+      "name": "Madiwala Traffic Police Station",
+      "nameKn": "ಮಡಿವಾಳ ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.921012,
+      "lon": 77.62067,
+      "operator": null,
+      "addr": "Madiwala Road, Santhosapuram, 1st Block Koramangala, Koramangala, Bengaluru"
+    },
+    {
+      "osmId": "node/1820438239",
+      "name": "Magadi Road Police Station",
+      "nameKn": null,
+      "lat": 12.974486,
+      "lon": 77.55125,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/12246090205",
+      "name": "Mahadevapura Traffic Police",
+      "nameKn": null,
+      "lat": 12.996489,
+      "lon": 77.693564,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1353870716",
+      "name": "Mahadevpura Police Station",
+      "nameKn": "ಮಹಾದೇವಪುರ ಅರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.996813,
+      "lon": 77.692838,
+      "operator": null,
+      "addr": "Whitefield Road"
+    },
+    {
+      "osmId": "way/781541656",
+      "name": "Mahalakshmipuram Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ ಮಹಾಲಕ್ಷ್ಮಿಪುರಂ",
+      "lat": 13.002841,
+      "lon": 77.547416,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4303556591",
+      "name": "Mahankali Police Station",
+      "nameKn": null,
+      "lat": 17.436026,
+      "lon": 78.49096,
+      "operator": null,
+      "addr": "Subash Road, Secunderabad"
+    },
+    {
+      "osmId": "way/841683106",
+      "name": "Mahe Police Station",
+      "nameKn": null,
+      "lat": 11.704852,
+      "lon": 75.533519,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9885016916",
+      "name": "Mahila police station",
+      "nameKn": null,
+      "lat": 17.341093,
+      "lon": 77.890384,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7623339921",
+      "name": "Malakpet Police Station",
+      "nameKn": null,
+      "lat": 17.370486,
+      "lon": 78.512004,
+      "operator": "Hyderbad City Police",
+      "addr": "Government Quarters, TV Tower, NH 9 Adjacent to, Malakpet, Hyderabad, Telangana 500036, Hyderabad"
+    },
+    {
+      "osmId": "node/428857750",
+      "name": "Maleshwaram Police station",
+      "nameKn": "ಮಲೇಶ್ವರಂ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.996681,
+      "lon": 77.569671,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1195564008",
+      "name": "Malharpeth Police station",
+      "nameKn": null,
+      "lat": 17.34455,
+      "lon": 74.00484,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1435322443",
+      "name": "Malkajgiri Police Station",
+      "nameKn": null,
+      "lat": 17.44987,
+      "lon": 78.537414,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446350980",
+      "name": "Mallur Police Station",
+      "nameKn": null,
+      "lat": 11.545299,
+      "lon": 78.142883,
+      "operator": null,
+      "addr": "Mallur, salem"
+    },
+    {
+      "osmId": "node/11882976875",
+      "name": "Malpe Police Station",
+      "nameKn": null,
+      "lat": 13.36065,
+      "lon": 74.703679,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2575697297",
+      "name": "Malur Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.002609,
+      "lon": 77.938556,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446279578",
+      "name": "Mandi Police Station",
+      "nameKn": "ಮಂಡಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.316341,
+      "lon": 76.654222,
+      "operator": null,
+      "addr": "Kabir Road, Mysore"
+    },
+    {
+      "osmId": "node/6779119308",
+      "name": "Mandya rural police station",
+      "nameKn": null,
+      "lat": 12.519357,
+      "lon": 76.884689,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8110746355",
+      "name": "Mangalhat Police station",
+      "nameKn": null,
+      "lat": 17.378408,
+      "lon": 78.460742,
+      "operator": null,
+      "addr": "Dhoolpet Road, Hyderabad"
+    },
+    {
+      "osmId": "node/3304487153",
+      "name": "Manipal Police Station",
+      "nameKn": "ಮಣಿಪಾಲ",
+      "lat": 13.349191,
+      "lon": 74.785973,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1189287978",
+      "name": "Marathahalli Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.945549,
+      "lon": 77.697947,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4447125314",
+      "name": "Marihal Police Station",
+      "nameKn": "ಮಾರಿಹಾಳ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.881449,
+      "lon": 74.66416,
+      "operator": null,
+      "addr": "Sulebhavi Cross, Bagalkot-Belgaum Rd, Marihal, Belgaum"
+    },
+    {
+      "osmId": "node/4407938135",
+      "name": "Market Police Station",
+      "nameKn": null,
+      "lat": 17.670196,
+      "lon": 75.906737,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6855642573",
+      "name": "Market Police Station",
+      "nameKn": null,
+      "lat": 15.862432,
+      "lon": 74.51973,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4445425089",
+      "name": "Mathur Police Station",
+      "nameKn": null,
+      "lat": 12.382841,
+      "lon": 78.412551,
+      "operator": null,
+      "addr": "Kancheepuram, kancheepuram"
+    },
+    {
+      "osmId": "way/836799760",
+      "name": "Mattannur Police Station",
+      "nameKn": null,
+      "lat": 11.930993,
+      "lon": 75.570577,
+      "operator": "Kerala Police",
+      "addr": null
+    },
+    {
+      "osmId": "node/4446294339",
+      "name": "Metagalli Police Station",
+      "nameKn": "ಮೇಟಗಳ್ಳಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.347141,
+      "lon": 76.630433,
+      "operator": null,
+      "addr": "Krishnaraja Sagara Road, Mysore"
+    },
+    {
+      "osmId": "node/951203526",
+      "name": "Mico Layout Police Station",
+      "nameKn": "ಮಿಕೋ ಬಡಾವಣೆ ಆರಕ್ಷಕ",
+      "lat": 12.908637,
+      "lon": 77.610565,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11649535553",
+      "name": "Mico Layout Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.913204,
+      "lon": 77.600983,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8855458763",
+      "name": "MIDC Police station",
+      "nameKn": null,
+      "lat": 18.409045,
+      "lon": 76.543086,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4326666280",
+      "name": "MIDC Police Station",
+      "nameKn": null,
+      "lat": 16.873221,
+      "lon": 74.63142,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/880097274",
+      "name": "Miyapur Police Strion",
+      "nameKn": null,
+      "lat": 17.496417,
+      "lon": 78.347549,
+      "operator": null,
+      "addr": "Hyderabad"
+    },
+    {
+      "osmId": "node/8386557382",
+      "name": "Miyapur Traffic Police Station",
+      "nameKn": null,
+      "lat": 17.496433,
+      "lon": 78.361565,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4413121635",
+      "name": "Modi Police Station",
+      "nameKn": null,
+      "lat": 17.65904,
+      "lon": 75.900554,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/12215535691",
+      "name": "Muddebihal Police Station",
+      "nameKn": null,
+      "lat": 16.349083,
+      "lon": 76.128848,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1396722552",
+      "name": "Mulbagal Police Station",
+      "nameKn": null,
+      "lat": 13.179666,
+      "lon": 78.415281,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/356556789",
+      "name": "Musheerabad- Police Station",
+      "nameKn": null,
+      "lat": 17.419353,
+      "lon": 78.500299,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/634123609",
+      "name": "Nallakunta Police Station",
+      "nameKn": null,
+      "lat": 17.407697,
+      "lon": 78.513311,
+      "operator": null,
+      "addr": "Adikmet Road, Vidyanagar."
+    },
+    {
+      "osmId": "way/312017989",
+      "name": "Nallappa Thana Police Station",
+      "nameKn": "ನಲ್ಲಪ್ಪ ಠಾಣಾ ಪೋಲಿಸ್ ಠಾಣೆ",
+      "lat": 12.308128,
+      "lon": 76.647248,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2052604524",
+      "name": "Nampally Police Station",
+      "nameKn": null,
+      "lat": 17.400089,
+      "lon": 78.460378,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/10960944029",
+      "name": "Nandigama police station",
+      "nameKn": null,
+      "lat": 17.117408,
+      "lon": 78.24865,
+      "operator": "Cyberabad police",
+      "addr": null
+    },
+    {
+      "osmId": "node/2090827123",
+      "name": "Nandini Layout Police Station",
+      "nameKn": "ನಂದಿನಿ ಲೇಔಟ್ ಪೋಲಿಸ್ ಠಾಣೆ",
+      "lat": 13.012468,
+      "lon": 77.536829,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4447072942",
+      "name": "Nangad Police Station",
+      "nameKn": "ನಂದಗಡ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.576141,
+      "lon": 74.56934,
+      "operator": null,
+      "addr": "Nangad, Belgaum, belgaum"
+    },
+    {
+      "osmId": "node/4827607329",
+      "name": "Nani Hills Police Station",
+      "nameKn": null,
+      "lat": 13.368885,
+      "lon": 77.684202,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4415810190",
+      "name": "Narayanaguda police station",
+      "nameKn": null,
+      "lat": 17.397857,
+      "lon": 78.489819,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/387857824",
+      "name": "Navanagar Police Station",
+      "nameKn": "ನವನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.392875,
+      "lon": 75.081499,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4428541149",
+      "name": "Navi Peth Police Station",
+      "nameKn": null,
+      "lat": 17.675573,
+      "lon": 75.898891,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/348684279",
+      "name": "Nehru Colony Outpost",
+      "nameKn": null,
+      "lat": 15.15259,
+      "lon": 76.942721,
+      "operator": null,
+      "addr": "Nehru Colony 2nd Cross, Ballari"
+    },
+    {
+      "osmId": "node/1471781362",
+      "name": "Nelamangala Police station",
+      "nameKn": "ನೆಲಮಂಗಲ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.099688,
+      "lon": 77.39108,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1471836954",
+      "name": "Nelamangala Rural Police station",
+      "nameKn": null,
+      "lat": 13.095895,
+      "lon": 77.403646,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6112964505",
+      "name": "Nelamangala Traffic Police Station",
+      "nameKn": null,
+      "lat": 13.092724,
+      "lon": 77.391214,
+      "operator": "Karnataka State Police",
+      "addr": "Bangalore - Nelamangala Expressway, Nelamangala"
+    },
+    {
+      "osmId": "way/1390313781",
+      "name": "New Police Station",
+      "nameKn": "ಹೊಸ ಪೋಲಿಸ್‌ ಠಾಣೆ",
+      "lat": 15.018366,
+      "lon": 75.93445,
+      "operator": null,
+      "addr": "Opposite Ambedker Circle, Huvina Hadagali"
+    },
+    {
+      "osmId": "node/11295829642",
+      "name": "NIMHANS Police Outpost",
+      "nameKn": null,
+      "lat": 12.940615,
+      "lon": 77.594921,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/192964068",
+      "name": "Office of Circle Inspector of Police",
+      "nameKn": "ಸರ್ಕಲ್ ಇನ್ಸ್‌ಪೆಕ್ಟರ್ ಪೋಲಿಸ್ ಕಛೇರಿ",
+      "lat": 13.314961,
+      "lon": 76.940038,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "relation/5625423",
+      "name": "Office of Circle Inspector of Police",
+      "nameKn": null,
+      "lat": 11.831855,
+      "lon": 75.565972,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1233754516",
+      "name": "Office of the Assisstant Commisioner of the Police",
+      "nameKn": null,
+      "lat": 13.100137,
+      "lon": 77.583962,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/12246090206",
+      "name": "Office Of The Assistant Commissioner Whitefield Subdivision",
+      "nameKn": null,
+      "lat": 12.996475,
+      "lon": 77.693678,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6397537187",
+      "name": "Office of the Deputy Superintendent of Police, Kundapura.",
+      "nameKn": null,
+      "lat": 13.618363,
+      "lon": 74.691436,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11084918152",
+      "name": "Old Police Station",
+      "nameKn": null,
+      "lat": 17.453333,
+      "lon": 78.41403,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/414062457",
+      "name": "Old Police Station",
+      "nameKn": "ಹಳೆ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.313118,
+      "lon": 77.145152,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4447538163",
+      "name": "One town Police Station",
+      "nameKn": null,
+      "lat": 14.678074,
+      "lon": 77.608502,
+      "operator": null,
+      "addr": "Old Town, Anantapur, Anantapur, Andhra Pradesh"
+    },
+    {
+      "osmId": "way/286555856",
+      "name": "Oorgaum Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.954947,
+      "lon": 78.259199,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/324863029",
+      "name": "Osmania University Police Station",
+      "nameKn": null,
+      "lat": 17.421527,
+      "lon": 78.525957,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5636854472",
+      "name": "Pahadishareef Police Station",
+      "nameKn": null,
+      "lat": 17.264146,
+      "lon": 78.474138,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446359348",
+      "name": "Palapatti B 10 Police Station",
+      "nameKn": null,
+      "lat": 11.669956,
+      "lon": 78.139485,
+      "operator": null,
+      "addr": "Palapatti, salem"
+    },
+    {
+      "osmId": "way/1227711041",
+      "name": "Palapatti Police Station",
+      "nameKn": null,
+      "lat": 11.669908,
+      "lon": 78.139521,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7390066518",
+      "name": "PALLOOR POLICE STATION",
+      "nameKn": null,
+      "lat": 11.732353,
+      "lon": 75.539992,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5274858124",
+      "name": "Panamaram police station",
+      "nameKn": null,
+      "lat": 11.740254,
+      "lon": 76.071328,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446368920",
+      "name": "Panamarathupatti Police Station",
+      "nameKn": null,
+      "lat": 11.561495,
+      "lon": 78.163966,
+      "operator": null,
+      "addr": "Panamarathupatti, salem"
+    },
+    {
+      "osmId": "node/1750823511",
+      "name": "Pandeshwara Police Station",
+      "nameKn": "ಪಾಂಡೇಶ್ವರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.856087,
+      "lon": 74.839313,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5167090507",
+      "name": "payambalam police control room",
+      "nameKn": null,
+      "lat": 11.870212,
+      "lon": 75.353565,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1794656846",
+      "name": "Peenya Police Station",
+      "nameKn": "ಪೀಣ್ಯ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.036011,
+      "lon": 77.521185,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/808433356",
+      "name": "Pension Mohalla Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.0091,
+      "lon": 76.095484,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6534651804",
+      "name": "POICE CHOUKI YEDSHI",
+      "nameKn": null,
+      "lat": 18.322686,
+      "lon": 75.963323,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6251295129",
+      "name": "police aid post",
+      "nameKn": null,
+      "lat": 11.625669,
+      "lon": 75.628809,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6174812789",
+      "name": "Police Aid Post Kakkayam",
+      "nameKn": null,
+      "lat": 11.552328,
+      "lon": 75.894024,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/10003730582",
+      "name": "Police Aid Post, Uppala",
+      "nameKn": null,
+      "lat": 12.67187,
+      "lon": 74.910467,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/491307139",
+      "name": "Police Assistance centre",
+      "nameKn": null,
+      "lat": 11.822789,
+      "lon": 76.089821,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4570069393",
+      "name": "Police Chowk",
+      "nameKn": null,
+      "lat": 17.342053,
+      "lon": 76.83776,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9856328138",
+      "name": "Police Circle Inspector Office",
+      "nameKn": null,
+      "lat": 13.166597,
+      "lon": 75.86681,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6853738200",
+      "name": "Police Commissioner Office",
+      "nameKn": null,
+      "lat": 15.870339,
+      "lon": 74.517193,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446378287",
+      "name": "Police Control Room Police Station",
+      "nameKn": null,
+      "lat": 11.64257,
+      "lon": 78.145951,
+      "operator": null,
+      "addr": "Police Inspector Quarters, Linemedu, salem"
+    },
+    {
+      "osmId": "node/11210672464",
+      "name": "Police Headquarter Latur",
+      "nameKn": null,
+      "lat": 18.389955,
+      "lon": 76.623439,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/663317752",
+      "name": "Police Headquarters",
+      "nameKn": null,
+      "lat": 12.969537,
+      "lon": 77.587762,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4517325190",
+      "name": "Police Help Booth",
+      "nameKn": null,
+      "lat": 11.633694,
+      "lon": 78.149501,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/613344125",
+      "name": "Police High Frequency Receiving Station",
+      "nameKn": null,
+      "lat": 15.762156,
+      "lon": 78.041989,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/779544830",
+      "name": "Police Office",
+      "nameKn": null,
+      "lat": 15.329426,
+      "lon": 74.767421,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/885593413",
+      "name": "Police Office Complex",
+      "nameKn": "ಪೊಲೀಸ್ ಕಛೇರಿ ಸಂಕೀರ್ಣ",
+      "lat": 13.002829,
+      "lon": 76.100821,
+      "operator": null,
+      "addr": "N.R Circle, Hassan"
+    },
+    {
+      "osmId": "node/4316648830",
+      "name": "Police Parade Ground",
+      "nameKn": null,
+      "lat": 16.843464,
+      "lon": 74.650581,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9869465462",
+      "name": "police quarters",
+      "nameKn": null,
+      "lat": 15.942282,
+      "lon": 78.547831,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/249888151",
+      "name": "Police Quarters",
+      "nameKn": "ಪೊಲೀಸ್ ವಸತಿಗೃಹ",
+      "lat": 12.407754,
+      "lon": 76.577493,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/279868288",
+      "name": "police quaters",
+      "nameKn": null,
+      "lat": 15.827848,
+      "lon": 78.028452,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9869465457",
+      "name": "police station",
+      "nameKn": null,
+      "lat": 15.942262,
+      "lon": 78.547521,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1500295711",
+      "name": "police station",
+      "nameKn": null,
+      "lat": 18.5812,
+      "lon": 78.454985,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1469285618",
+      "name": "Police station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.053016,
+      "lon": 76.209664,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3732488445",
+      "name": "Police station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 14.621251,
+      "lon": 74.825326,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446473390",
+      "name": "Police station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.193851,
+      "lon": 76.666998,
+      "operator": null,
+      "addr": "Toranagallu, Bellary"
+    },
+    {
+      "osmId": "node/8386261012",
+      "name": "Police station",
+      "nameKn": null,
+      "lat": 17.534999,
+      "lon": 78.434679,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/289600239",
+      "name": "Police station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.681635,
+      "lon": 77.469718,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/768458342",
+      "name": "Police station",
+      "nameKn": null,
+      "lat": 15.397523,
+      "lon": 77.500958,
+      "operator": "AP government",
+      "addr": "Pattikonda"
+    },
+    {
+      "osmId": "node/626897218",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.365527,
+      "lon": 78.499903,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/626897291",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.371447,
+      "lon": 78.482082,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/672690548",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.592309,
+      "lon": 74.451167,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/703543252",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.426532,
+      "lon": 78.549373,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/928692475",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.422316,
+      "lon": 78.464918,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1038395539",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.421139,
+      "lon": 78.483921,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1242837996",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 15.351807,
+      "lon": 76.154131,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1472981151",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.936343,
+      "lon": 77.561501,
+      "operator": "Karnataka Police Department",
+      "addr": null
+    },
+    {
+      "osmId": "node/1473086293",
+      "name": "Police Station",
+      "nameKn": "ಹರಿಹರ ಆರ���್ಷಕ ಠಾಣೆ",
+      "lat": 14.514982,
+      "lon": 75.806221,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1474289550",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 15.429617,
+      "lon": 75.632844,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1650147883",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.097529,
+      "lon": 76.555826,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1803675803",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.304355,
+      "lon": 78.203113,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1813627626",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 13.938609,
+      "lon": 75.576023,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1821366073",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.529286,
+      "lon": 78.205727,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1825168528",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.935314,
+      "lon": 77.355997,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1839790673",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 14.469202,
+      "lon": 75.918724,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1933576230",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.274637,
+      "lon": 76.670618,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1987115250",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.556425,
+      "lon": 75.39307,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2412755781",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.368644,
+      "lon": 78.536577,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2414140025",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 14.220252,
+      "lon": 74.798918,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2460055285",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 17.180061,
+      "lon": 77.284989,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2564054079",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 14.164156,
+      "lon": 77.812105,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3164902959",
+      "name": "Police Station",
+      "nameKn": "ಟಿಬಿ ಡ್ಯಾಂ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.265817,
+      "lon": 76.349724,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3201281726",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.334999,
+      "lon": 78.46836,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4009672417",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.299899,
+      "lon": 76.678898,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4187308295",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.392366,
+      "lon": 78.468935,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4250255934",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 15.264522,
+      "lon": 74.044373,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4376816582",
+      "name": "Police Station",
+      "nameKn": "ಹೊನ್ನಾವರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 14.281877,
+      "lon": 74.450834,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4445756938",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.839624,
+      "lon": 74.509642,
+      "operator": null,
+      "addr": "Shahapur, Belgaum, belgaum"
+    },
+    {
+      "osmId": "node/4446249554",
+      "name": "Police Station",
+      "nameKn": "ನಜರಬಾದ್ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.308414,
+      "lon": 76.667319,
+      "operator": null,
+      "addr": "Nazarabad Main Road, Mysuru"
+    },
+    {
+      "osmId": "node/4446359665",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.749643,
+      "lon": 78.345403,
+      "operator": null,
+      "addr": "Krishnagiri Palamaner Highway, Chittoor"
+    },
+    {
+      "osmId": "node/4446460626",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.138093,
+      "lon": 76.925086,
+      "operator": null,
+      "addr": "Brucepettah, Bellary"
+    },
+    {
+      "osmId": "node/4446479376",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 16.415039,
+      "lon": 76.929181,
+      "operator": null,
+      "addr": "Deodurga, Raichur"
+    },
+    {
+      "osmId": "node/4472318420",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.908174,
+      "lon": 77.636833,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4615790624",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 14.718082,
+      "lon": 76.746568,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4794996846",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.308372,
+      "lon": 77.148291,
+      "operator": "Karnataka State Police",
+      "addr": null
+    },
+    {
+      "osmId": "node/4849107667",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 14.789093,
+      "lon": 75.986509,
+      "operator": null,
+      "addr": "Hospet-Harihar Road, Haranahalli"
+    },
+    {
+      "osmId": "node/5197810923",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 11.926495,
+      "lon": 76.937979,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5300836957",
+      "name": "Police Station",
+      "nameKn": "ಶೃಂಗೇರಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.419171,
+      "lon": 75.253,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5313657423",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 16.829022,
+      "lon": 75.714846,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6367890840",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.306512,
+      "lon": 78.073656,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6829432794",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 18.54056,
+      "lon": 77.892238,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6853050210",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 16.623267,
+      "lon": 77.84066,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7244140126",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.529709,
+      "lon": 78.264711,
+      "operator": null,
+      "addr": "patancheru"
+    },
+    {
+      "osmId": "node/7244280429",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.462868,
+      "lon": 78.364221,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7865933385",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.38916,
+      "lon": 75.534226,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7930461092",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.533181,
+      "lon": 78.213626,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8298978491",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.803766,
+      "lon": 77.627186,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9355590862",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.48024,
+      "lon": 78.511476,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9489365741",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.538839,
+      "lon": 77.766058,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9783706519",
+      "name": "Police Station",
+      "nameKn": "ಬೈಯಪ್ಪನಹಳ್ಳಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.996563,
+      "lon": 77.642578,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9887230592",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.481597,
+      "lon": 78.415172,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/10806894195",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 18.077403,
+      "lon": 76.592733,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/10819097902",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 14.56054,
+      "lon": 77.856296,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11034095984",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 14.026573,
+      "lon": 74.529555,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11248335788",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.484508,
+      "lon": 75.956524,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11874224022",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 14.612622,
+      "lon": 74.839468,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11882976913",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 13.380651,
+      "lon": 74.672541,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/12265548492",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 13.074719,
+      "lon": 77.633371,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/12918679344",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 13.232959,
+      "lon": 75.359107,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13205997044",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.871563,
+      "lon": 77.576058,
+      "operator": "Bengaluru Police - Konankunte Beat",
+      "addr": null
+    },
+    {
+      "osmId": "node/13253830266",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 15.478317,
+      "lon": 77.386837,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13347906368",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 14.544011,
+      "lon": 74.32154,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13463594949",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 11.817677,
+      "lon": 76.792439,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13625209403",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.278143,
+      "lon": 76.883256,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13774340101",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.189088,
+      "lon": 78.126426,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/160435099",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.535236,
+      "lon": 75.365724,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/162173870",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 15.350655,
+      "lon": 75.13933,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/205016768",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.863335,
+      "lon": 74.813518,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/249517268",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.40622,
+      "lon": 76.572466,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/293948696",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 16.762771,
+      "lon": 77.132476,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/320159641",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 13.339585,
+      "lon": 75.771282,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/320159642",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 13.340073,
+      "lon": 75.772796,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/342267243",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.431627,
+      "lon": 78.369944,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/349960257",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 17.130291,
+      "lon": 76.934503,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/364849899",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.26362,
+      "lon": 76.644809,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/397916570",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.959276,
+      "lon": 76.61098,
+      "operator": "Karnataka State Police",
+      "addr": "NH 48, Hiriyur"
+    },
+    {
+      "osmId": "way/431810965",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 15.32355,
+      "lon": 74.025878,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/474302061",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.199223,
+      "lon": 77.705658,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/532563619",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 11.87356,
+      "lon": 75.370066,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/543782627",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.653784,
+      "lon": 77.200523,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/614077957",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 15.562032,
+      "lon": 74.010378,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/668612952",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.876672,
+      "lon": 77.600088,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/726161465",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 17.910074,
+      "lon": 77.514271,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/732894683",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 15.850952,
+      "lon": 75.120493,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/779544828",
+      "name": "Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.3295,
+      "lon": 74.767107,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/882015793",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 11.749641,
+      "lon": 75.485728,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/885392085",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 16.317114,
+      "lon": 77.698776,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/902955684",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.368156,
+      "lon": 78.52769,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/933790893",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 11.660456,
+      "lon": 76.162236,
+      "operator": "Government",
+      "addr": "Meenangadi"
+    },
+    {
+      "osmId": "way/1065763447",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.885446,
+      "lon": 77.671825,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1076054322",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.307141,
+      "lon": 76.664388,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1144454823",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 13.510702,
+      "lon": 75.097608,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1172957612",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 17.40223,
+      "lon": 78.560299,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1217247634",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.965411,
+      "lon": 77.510002,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1353870717",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.996492,
+      "lon": 77.693589,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1454368627",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 11.774323,
+      "lon": 78.207721,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1471879856",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 12.530606,
+      "lon": 78.210572,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "relation/11500349",
+      "name": "Police Station",
+      "nameKn": null,
+      "lat": 11.930993,
+      "lon": 75.570577,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/802848649",
+      "name": "Police Station , noolpuzha",
+      "nameKn": null,
+      "lat": 11.605193,
+      "lon": 76.32455,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/858051516",
+      "name": "Police Station ,Ambalavayal",
+      "nameKn": null,
+      "lat": 11.618407,
+      "lon": 76.210791,
+      "operator": null,
+      "addr": "Ambalavayal"
+    },
+    {
+      "osmId": "node/9789801688",
+      "name": "Police Station ,Bedakam",
+      "nameKn": null,
+      "lat": 12.468263,
+      "lon": 75.184,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/973215411",
+      "name": "Police Station ,Edacheri",
+      "nameKn": null,
+      "lat": 11.658558,
+      "lon": 75.611562,
+      "operator": "Kerala Police",
+      "addr": null
+    },
+    {
+      "osmId": "way/1066656080",
+      "name": "Police Station ,Kambalakkad",
+      "nameKn": null,
+      "lat": 11.688191,
+      "lon": 76.079424,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5273447596",
+      "name": "Police Station ,Meenangadi",
+      "nameKn": null,
+      "lat": 11.660401,
+      "lon": 76.162213,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8667718018",
+      "name": "Police Station ,Meppadi",
+      "nameKn": null,
+      "lat": 11.557757,
+      "lon": 76.131094,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1064303465",
+      "name": "Police Station ,Nadapuram",
+      "nameKn": null,
+      "lat": 11.687107,
+      "lon": 75.652302,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/797783953",
+      "name": "Police Station ,Nileshwar",
+      "nameKn": null,
+      "lat": 12.249252,
+      "lon": 75.131134,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1067883145",
+      "name": "Police Station ,Padinjarathara",
+      "nameKn": null,
+      "lat": 11.691598,
+      "lon": 75.976335,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9794519638",
+      "name": "Police Station ,Panamaram",
+      "nameKn": null,
+      "lat": 11.739073,
+      "lon": 76.073406,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9789830678",
+      "name": "Police Station ,Rajapuram",
+      "nameKn": null,
+      "lat": 12.421092,
+      "lon": 75.247415,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1067883144",
+      "name": "Police Station ,Thaliparamba",
+      "nameKn": null,
+      "lat": 12.037416,
+      "lon": 75.36305,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1066656079",
+      "name": "Police Station ,Thirunelli",
+      "nameKn": null,
+      "lat": 11.900618,
+      "lon": 76.007645,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9794519637",
+      "name": "Police Station ,Thondernadu",
+      "nameKn": null,
+      "lat": 11.743498,
+      "lon": 75.876554,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/804101298",
+      "name": "Police Station ,Valayam",
+      "nameKn": null,
+      "lat": 11.722233,
+      "lon": 75.67009,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/10121520204",
+      "name": "Police Station Chombala",
+      "nameKn": null,
+      "lat": 11.678378,
+      "lon": 75.552622,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/801029896",
+      "name": "Police Station Edakkad",
+      "nameKn": null,
+      "lat": 11.803185,
+      "lon": 75.446131,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4447104817",
+      "name": "Police Station Ghatpradha",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 16.169187,
+      "lon": 74.82135,
+      "operator": null,
+      "addr": "Ghatpradha, Belgaum, Belgaum"
+    },
+    {
+      "osmId": "way/1111098691",
+      "name": "Police Station Gopalpet",
+      "nameKn": null,
+      "lat": 16.389259,
+      "lon": 78.141611,
+      "operator": "Telangana Police Department",
+      "addr": "Gopalpet"
+    },
+    {
+      "osmId": "node/13700263757",
+      "name": "Police Station Keshampet",
+      "nameKn": null,
+      "lat": 16.95377,
+      "lon": 78.348133,
+      "operator": null,
+      "addr": "Keshampet"
+    },
+    {
+      "osmId": "way/438955401",
+      "name": "Police Station Latur Ghramine",
+      "nameKn": null,
+      "lat": 18.398335,
+      "lon": 76.60229,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446340502",
+      "name": "Police Station Mandya West",
+      "nameKn": null,
+      "lat": 12.527029,
+      "lon": 76.890765,
+      "operator": null,
+      "addr": "Vidya Nagar, mandya"
+    },
+    {
+      "osmId": "node/4447145593",
+      "name": "Police Station Mudalagi",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ ಮುಡಲಗಿ",
+      "lat": 16.33741,
+      "lon": 74.964136,
+      "operator": null,
+      "addr": "Mudalgi, Belgaum, Belgaum"
+    },
+    {
+      "osmId": "node/8386655627",
+      "name": "Police Station Nawabpet",
+      "nameKn": null,
+      "lat": 17.428878,
+      "lon": 77.967395,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4447099779",
+      "name": "Police Station Ramadurg",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ ರಾಮದುರ್ಗ",
+      "lat": 15.949259,
+      "lon": 75.294799,
+      "operator": null,
+      "addr": "Ramadurg Belgaum, Belgaum"
+    },
+    {
+      "osmId": "way/801848160",
+      "name": "Police station Shirur Anantpal",
+      "nameKn": null,
+      "lat": 18.341834,
+      "lon": 76.841521,
+      "operator": "Govt of Maharashtra",
+      "addr": "Old Main Road, Shirur Anantpal"
+    },
+    {
+      "osmId": "node/10777541153",
+      "name": "Police station Udgir Rural.",
+      "nameKn": null,
+      "lat": 18.408411,
+      "lon": 77.100494,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/895038246",
+      "name": "Police Station, Alakode",
+      "nameKn": null,
+      "lat": 12.199692,
+      "lon": 75.46315,
+      "operator": null,
+      "addr": "ഉദയഗിരി-ചെറുപുഴ, Alakode"
+    },
+    {
+      "osmId": "node/8434395440",
+      "name": "Police Station, Aralam",
+      "nameKn": null,
+      "lat": 11.971765,
+      "lon": 75.781946,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/803300416",
+      "name": "Police Station, Chakkarakkal",
+      "nameKn": null,
+      "lat": 11.890339,
+      "lon": 75.45729,
+      "operator": "government",
+      "addr": "kannur"
+    },
+    {
+      "osmId": "way/478980814",
+      "name": "Police Station, Cherupuzha",
+      "nameKn": null,
+      "lat": 12.270923,
+      "lon": 75.360875,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7518241792",
+      "name": "Police Station, Chokli",
+      "nameKn": null,
+      "lat": 11.722528,
+      "lon": 75.563469,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1064300926",
+      "name": "Police Station, Chombala",
+      "nameKn": null,
+      "lat": 11.677851,
+      "lon": 75.552411,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1668668954",
+      "name": "Police Station, Dharmadam",
+      "nameKn": null,
+      "lat": 11.774705,
+      "lon": 75.466106,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/10258951155",
+      "name": "Police Station, Edakkad",
+      "nameKn": null,
+      "lat": 11.803249,
+      "lon": 75.446186,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7499261117",
+      "name": "Police Station, Hosdurg",
+      "nameKn": null,
+      "lat": 12.312718,
+      "lon": 75.091012,
+      "operator": null,
+      "addr": "Kasaragod - Kanhangad Road, Kanhangad"
+    },
+    {
+      "osmId": "way/798619528",
+      "name": "Police Station, Irikkur",
+      "nameKn": null,
+      "lat": 11.983548,
+      "lon": 75.553766,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/895617200",
+      "name": "Police Station, Iritty",
+      "nameKn": null,
+      "lat": 11.992693,
+      "lon": 75.68139,
+      "operator": "government",
+      "addr": "Thalassery - Coorg Highway, iritty"
+    },
+    {
+      "osmId": "node/9787587662",
+      "name": "Police Station, Kadirur",
+      "nameKn": null,
+      "lat": 11.781639,
+      "lon": 75.534667,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1067883146",
+      "name": "Police Station, Kalpetta",
+      "nameKn": null,
+      "lat": 11.602998,
+      "lon": 76.084502,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9787608343",
+      "name": "Police Station, Kannavam",
+      "nameKn": null,
+      "lat": 11.84428,
+      "lon": 75.659482,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/836799730",
+      "name": "Police Station, Kannur Interantional Airport",
+      "nameKn": null,
+      "lat": 11.9148,
+      "lon": 75.551057,
+      "operator": "Kerala Police",
+      "addr": "Kannur International Airport"
+    },
+    {
+      "osmId": "node/9787608342",
+      "name": "Police Station, Kannur Town",
+      "nameKn": null,
+      "lat": 11.873891,
+      "lon": 75.370978,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/963383128",
+      "name": "Police Station, Karikkottakari",
+      "nameKn": null,
+      "lat": 12.000721,
+      "lon": 75.753775,
+      "operator": null,
+      "addr": "karikottakari"
+    },
+    {
+      "osmId": "node/9789777397",
+      "name": "Police Station, Kasaragod",
+      "nameKn": null,
+      "lat": 12.504429,
+      "lon": 74.986834,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7523586769",
+      "name": "Police Station, Kelakam",
+      "nameKn": null,
+      "lat": 11.895397,
+      "lon": 75.808431,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/952219723",
+      "name": "Police Station, Kenichira",
+      "nameKn": null,
+      "lat": 11.724118,
+      "lon": 76.143617,
+      "operator": null,
+      "addr": "Kenichira-Poothadi Road, Kenichira"
+    },
+    {
+      "osmId": "node/7459083860",
+      "name": "Police Station, Kolavaloor",
+      "nameKn": null,
+      "lat": 11.766205,
+      "lon": 75.625108,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1064319197",
+      "name": "Police Station, Koorachundu",
+      "nameKn": null,
+      "lat": 11.541365,
+      "lon": 75.846729,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9787655593",
+      "name": "Police Station, Kudiyanmala",
+      "nameKn": null,
+      "lat": 12.142635,
+      "lon": 75.550944,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/377600335",
+      "name": "Police Station, Kuthuparamba",
+      "nameKn": null,
+      "lat": 11.831976,
+      "lon": 75.566155,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/866952615",
+      "name": "Police Station, Malur",
+      "nameKn": null,
+      "lat": 11.890936,
+      "lon": 75.647175,
+      "operator": "Government",
+      "addr": "Mattannur - Sivapuram -Tholambra - Peravoor Road, Thrikkadaripoil"
+    },
+    {
+      "osmId": "way/1066027725",
+      "name": "Police Station, Manjeshwar",
+      "nameKn": null,
+      "lat": 12.715185,
+      "lon": 74.89113,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8661909814",
+      "name": "Police Station, Marrakarkandy, Kannur City",
+      "nameKn": null,
+      "lat": 11.85831,
+      "lon": 75.393293,
+      "operator": "government",
+      "addr": null
+    },
+    {
+      "osmId": "node/9787655588",
+      "name": "Police Station, Mattannur",
+      "nameKn": null,
+      "lat": 11.931178,
+      "lon": 75.570315,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/805263405",
+      "name": "Police Station, Mayyil",
+      "nameKn": null,
+      "lat": 11.995128,
+      "lon": 75.448665,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/795870645",
+      "name": "Police Station, Melparamba",
+      "nameKn": null,
+      "lat": 12.484674,
+      "lon": 75.057273,
+      "operator": null,
+      "addr": "Kasargod-Kannur-Calicut Highway, Chattanchal"
+    },
+    {
+      "osmId": "node/9766020603",
+      "name": "Police Station, Meppadi",
+      "nameKn": null,
+      "lat": 11.55317,
+      "lon": 76.130634,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/805121637",
+      "name": "Police Station, Meppayur",
+      "nameKn": null,
+      "lat": 11.530642,
+      "lon": 75.709774,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9787655589",
+      "name": "Police Station, Muzhakkunnu",
+      "nameKn": null,
+      "lat": 11.936909,
+      "lon": 75.707328,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9310875178",
+      "name": "police station, New Mahe",
+      "nameKn": null,
+      "lat": 11.732626,
+      "lon": 75.526779,
+      "operator": "government",
+      "addr": "new mahe"
+    },
+    {
+      "osmId": "node/7461311184",
+      "name": "Police Station, Panoor",
+      "nameKn": null,
+      "lat": 11.759491,
+      "lon": 75.583212,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9787655590",
+      "name": "Police Station, Pariyaram",
+      "nameKn": null,
+      "lat": 12.06923,
+      "lon": 75.295895,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/784709877",
+      "name": "Police Station, Payangadi",
+      "nameKn": null,
+      "lat": 12.031051,
+      "lon": 75.265665,
+      "operator": null,
+      "addr": "Pilathara - Pazhayangadi - Pappinisseri Road, Payangadi"
+    },
+    {
+      "osmId": "way/1451297451",
+      "name": "Police Station, Payyanur",
+      "nameKn": null,
+      "lat": 12.110171,
+      "lon": 75.210594,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9787655592",
+      "name": "Police Station, Payyavoor",
+      "nameKn": null,
+      "lat": 12.043585,
+      "lon": 75.582836,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7475303692",
+      "name": "Police Station, Peravoor",
+      "nameKn": null,
+      "lat": 11.899708,
+      "lon": 75.730573,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/895674420",
+      "name": "Police Station, Peringome",
+      "nameKn": null,
+      "lat": 12.22388,
+      "lon": 75.313897,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3518399524",
+      "name": "Police Station, Shirur Anatpal",
+      "nameKn": null,
+      "lat": 18.341856,
+      "lon": 76.841606,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9787655591",
+      "name": "Police Station, Sreekandapuram",
+      "nameKn": null,
+      "lat": 12.046043,
+      "lon": 75.506019,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1064304519",
+      "name": "Police station, Thottilpalam",
+      "nameKn": null,
+      "lat": 11.677832,
+      "lon": 75.780128,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/904925903",
+      "name": "Police Station, Ulikkal",
+      "nameKn": null,
+      "lat": 12.041069,
+      "lon": 75.662837,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9803805953",
+      "name": "Police Station, Vadakara",
+      "nameKn": null,
+      "lat": 11.594591,
+      "lon": 75.588217,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1065497227",
+      "name": "Police Station, Vadakara",
+      "nameKn": null,
+      "lat": 11.594421,
+      "lon": 75.58783,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/904939263",
+      "name": "Police Station, Valapattanam",
+      "nameKn": null,
+      "lat": 11.92416,
+      "lon": 75.351279,
+      "operator": "Government",
+      "addr": "Valapattanam, Kannur"
+    },
+    {
+      "osmId": "node/10684957110",
+      "name": "Police Station, Valayam",
+      "nameKn": null,
+      "lat": 11.722245,
+      "lon": 75.670122,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/894892720",
+      "name": "Police Station, Vellarikund",
+      "nameKn": null,
+      "lat": 12.366808,
+      "lon": 75.293629,
+      "operator": "Government of Kerala",
+      "addr": "Vellarikund, Vellarikund"
+    },
+    {
+      "osmId": "way/835982421",
+      "name": "Police Station, Vythiri",
+      "nameKn": null,
+      "lat": 11.549009,
+      "lon": 76.039289,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9789671032",
+      "name": "Police Station,Adhur",
+      "nameKn": null,
+      "lat": 12.553472,
+      "lon": 75.184435,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/819316065",
+      "name": "Police Station,Ambalathara",
+      "nameKn": null,
+      "lat": 12.371998,
+      "lon": 75.134064,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9789663955",
+      "name": "Police Station,Badiadka",
+      "nameKn": null,
+      "lat": 12.588137,
+      "lon": 75.070296,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/802446321",
+      "name": "Police Station,Bekal",
+      "nameKn": null,
+      "lat": 12.414974,
+      "lon": 75.022284,
+      "operator": null,
+      "addr": "Kottikkulam, Palakunnu"
+    },
+    {
+      "osmId": "way/937971428",
+      "name": "Police Station,Chandera",
+      "nameKn": null,
+      "lat": 12.185847,
+      "lon": 75.170704,
+      "operator": "state goverment",
+      "addr": "Chandera -Trikaripur -Olavara Road, kalikkadavu"
+    },
+    {
+      "osmId": "way/796571374",
+      "name": "Police Station,Cheemeni",
+      "nameKn": null,
+      "lat": 12.236994,
+      "lon": 75.230731,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/799288532",
+      "name": "Police Station,Chittarikkal",
+      "nameKn": null,
+      "lat": 12.323843,
+      "lon": 75.357016,
+      "operator": null,
+      "addr": "Chittarikkal"
+    },
+    {
+      "osmId": "way/804710262",
+      "name": "Police Station,Kannapuram",
+      "nameKn": null,
+      "lat": 11.992834,
+      "lon": 75.305811,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1066027944",
+      "name": "Police Station,Kumbla",
+      "nameKn": null,
+      "lat": 12.594589,
+      "lon": 74.94438,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3696726099",
+      "name": "Police Station,Kuttiady",
+      "nameKn": null,
+      "lat": 11.652044,
+      "lon": 75.753495,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/257229106",
+      "name": "Police Station,Mananthavady",
+      "nameKn": null,
+      "lat": 11.797173,
+      "lon": 76.003843,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/787376128",
+      "name": "Police Station,Payyoli",
+      "nameKn": null,
+      "lat": 11.513168,
+      "lon": 75.621034,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/895512620",
+      "name": "Police Station,Perambra",
+      "nameKn": null,
+      "lat": 11.558981,
+      "lon": 75.757433,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1064314965",
+      "name": "Police Station,Peruvannamoozhi",
+      "nameKn": null,
+      "lat": 11.598991,
+      "lon": 75.822125,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/7462625816",
+      "name": "Police Station,Pulpally",
+      "nameKn": null,
+      "lat": 11.793453,
+      "lon": 76.164876,
+      "operator": null,
+      "addr": "Pulpally-Perikkallor_Kabanigiri_Marakkadav_Seethamount Road, Pulpally"
+    },
+    {
+      "osmId": "node/7470718256",
+      "name": "Police Station,sulthan bathery",
+      "nameKn": null,
+      "lat": 11.662895,
+      "lon": 76.260627,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/801908367",
+      "name": "Police Station,Thalapuzha",
+      "nameKn": null,
+      "lat": 11.842204,
+      "lon": 75.954877,
+      "operator": null,
+      "addr": "thalapuzha"
+    },
+    {
+      "osmId": "node/6283636095",
+      "name": "Police station,umerga",
+      "nameKn": null,
+      "lat": 17.835979,
+      "lon": 76.629626,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8493488117",
+      "name": "Police Station,Vellamunda",
+      "nameKn": null,
+      "lat": 11.735046,
+      "lon": 75.935197,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1066043585",
+      "name": "Police Station,Vidyanagar",
+      "nameKn": null,
+      "lat": 12.521274,
+      "lon": 75.016373,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1159464508",
+      "name": "Police Station.",
+      "nameKn": null,
+      "lat": 18.392013,
+      "lon": 77.116582,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1388411537",
+      "name": "Police training center",
+      "nameKn": null,
+      "lat": 17.387195,
+      "lon": 78.517429,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11210650932",
+      "name": "Police Training Center, Babhalgaon",
+      "nameKn": null,
+      "lat": 18.389406,
+      "lon": 76.624772,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11210650596",
+      "name": "Police Welfare Highschool",
+      "nameKn": null,
+      "lat": 18.3887,
+      "lon": 76.619447,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3766893594",
+      "name": "Ponda Police Station",
+      "nameKn": null,
+      "lat": 15.399361,
+      "lon": 74.004288,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6018675386",
+      "name": "PSI quarters",
+      "nameKn": null,
+      "lat": 12.40777,
+      "lon": 76.577701,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1107016495",
+      "name": "Pulakeshi Nagar Police Station",
+      "nameKn": "ಪುಲಕೇಶಿನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.999347,
+      "lon": 77.619613,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/897088028",
+      "name": "Punjagutta Police Station",
+      "nameKn": null,
+      "lat": 17.426243,
+      "lon": 78.452375,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4250255848",
+      "name": "Quepem Police Station",
+      "nameKn": null,
+      "lat": 15.217839,
+      "lon": 74.06474,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/963352879",
+      "name": "R T Nagar Traffic Police station",
+      "nameKn": null,
+      "lat": 13.033376,
+      "lon": 77.588611,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/860333009",
+      "name": "Raidurgam, Cyberabad",
+      "nameKn": null,
+      "lat": 17.423342,
+      "lon": 78.380577,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1118255762",
+      "name": "Rajaji Nagar Police Station",
+      "nameKn": "ರಾಜಾಜಿನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.994506,
+      "lon": 77.554298,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1443188659",
+      "name": "Rajarajeshwari Nagar Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.912812,
+      "lon": 77.520516,
+      "operator": null,
+      "addr": "Mysore Road, Rajarajeshwari Nagar, Sachidananda Nagar, RR Nagar, Bengaluru"
+    },
+    {
+      "osmId": "way/439644623",
+      "name": "Rajarampuri Police Station",
+      "nameKn": null,
+      "lat": 16.690411,
+      "lon": 74.247102,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/879127952",
+      "name": "Ramachndrapuram Police Station",
+      "nameKn": null,
+      "lat": 17.494456,
+      "lon": 78.316331,
+      "operator": null,
+      "addr": "Old Bombay Road, Hyderabad"
+    },
+    {
+      "osmId": "node/6991301269",
+      "name": "Ramamurthy Nagar Police Station",
+      "nameKn": null,
+      "lat": 13.004188,
+      "lon": 77.665939,
+      "operator": null,
+      "addr": "Kempegowda Underpass Road"
+    },
+    {
+      "osmId": "way/367581709",
+      "name": "Ramanagara Prison",
+      "nameKn": "ರಾಮನಗರ ಕಾರಾಗೃಹ",
+      "lat": 12.733433,
+      "lon": 77.296889,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/356556815",
+      "name": "Ramgopalpet old police station",
+      "nameKn": null,
+      "lat": 17.43621,
+      "lon": 78.48835,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1038396678",
+      "name": "Ramgopalpet Police Station",
+      "nameKn": null,
+      "lat": 17.436164,
+      "lon": 78.488475,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4614310919",
+      "name": "Ramgopalpet Police Station",
+      "nameKn": null,
+      "lat": 17.440561,
+      "lon": 78.479125,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2465514589",
+      "name": "Regional Transport Office",
+      "nameKn": "ಆರ್ ಟಿ ಒ ಕಛೇರಿ",
+      "lat": 16.753434,
+      "lon": 77.125952,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/11208502799",
+      "name": "Renapur Naka Police Chowki",
+      "nameKn": null,
+      "lat": 18.408776,
+      "lon": 76.567356,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/858400761",
+      "name": "RKV POLICE STATION",
+      "nameKn": null,
+      "lat": 14.337903,
+      "lon": 78.536276,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/207858102",
+      "name": "Robertsonpet Police station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.957583,
+      "lon": 78.271711,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446437341",
+      "name": "Roza Police Station",
+      "nameKn": "ರೌಝ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 17.346114,
+      "lon": 76.85195,
+      "operator": null,
+      "addr": "Khaja Colony, Kalaburagi"
+    },
+    {
+      "osmId": "way/1386042651",
+      "name": "RT Nagar Police Station",
+      "nameKn": "ಆರ್ ಟಿ ನಗರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 13.024685,
+      "lon": 77.593196,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3197950622",
+      "name": "RTO Office Mananthavady",
+      "nameKn": null,
+      "lat": 11.749318,
+      "lon": 76.017488,
+      "operator": null,
+      "addr": "Mananthavady- Kalpetta road, wayanad"
+    },
+    {
+      "osmId": "node/13931254174",
+      "name": "Rural Police station",
+      "nameKn": null,
+      "lat": 15.257207,
+      "lon": 74.621261,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/133242913",
+      "name": "Rural Police station",
+      "nameKn": "ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.519406,
+      "lon": 76.884609,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1789375892",
+      "name": "Rural Police Station",
+      "nameKn": "ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 14.450992,
+      "lon": 75.920645,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1900761946",
+      "name": "Rural Police Station",
+      "nameKn": "ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.429662,
+      "lon": 75.725476,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2353097442",
+      "name": "Rural Police Station",
+      "nameKn": "ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.307464,
+      "lon": 76.29412,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2356001457",
+      "name": "Rural Police Station",
+      "nameKn": "ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 16.762891,
+      "lon": 77.132669,
+      "operator": null,
+      "addr": "Balaji Temple Road"
+    },
+    {
+      "osmId": "node/2933888284",
+      "name": "Rural Police Station",
+      "nameKn": "ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 16.694831,
+      "lon": 76.845385,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9816866773",
+      "name": "Rural Police Station, Supe",
+      "nameKn": null,
+      "lat": 18.333118,
+      "lon": 74.370637,
+      "operator": "Vadgaon Nimbalkar",
+      "addr": "Supa"
+    },
+    {
+      "osmId": "node/2432478978",
+      "name": "Rural Police Station,Thyamagondulu",
+      "nameKn": "ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.21583,
+      "lon": 77.300644,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/954991179",
+      "name": "Rural S P Office",
+      "nameKn": null,
+      "lat": 11.98511,
+      "lon": 75.370254,
+      "operator": "Kerala Police",
+      "addr": null
+    },
+    {
+      "osmId": "way/431634716",
+      "name": "S P Office",
+      "nameKn": null,
+      "lat": 16.849389,
+      "lon": 74.59446,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/896087163",
+      "name": "S P Office",
+      "nameKn": null,
+      "lat": 11.578852,
+      "lon": 75.599672,
+      "operator": "Government",
+      "addr": "Kannur-Calicut-Valanchery Highway, vadakara"
+    },
+    {
+      "osmId": "way/347425037",
+      "name": "S.J. Park Police",
+      "nameKn": null,
+      "lat": 12.960948,
+      "lon": 77.58313,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/443769583",
+      "name": "Sadar Bazaar Police Station",
+      "nameKn": null,
+      "lat": 17.655771,
+      "lon": 75.911643,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/772835104",
+      "name": "Sadhashivanagar Police Station",
+      "nameKn": "ಸದಾಶಿವನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.014966,
+      "lon": 77.572487,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/331594013",
+      "name": "Sagar Rural Police Station",
+      "nameKn": "ಸಾಗರ ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 14.167833,
+      "lon": 75.032235,
+      "operator": "Karnataka Police",
+      "addr": null
+    },
+    {
+      "osmId": "way/331591066",
+      "name": "Sagar Urban Police Station",
+      "nameKn": "ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ, ಸಾಗರ",
+      "lat": 14.167744,
+      "lon": 75.023139,
+      "operator": "Karnataka State Police",
+      "addr": null
+    },
+    {
+      "osmId": "node/726162714",
+      "name": "Saifabad Police Station",
+      "nameKn": null,
+      "lat": 17.411087,
+      "lon": 78.464608,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/577127188",
+      "name": "Saifabad Police Station",
+      "nameKn": null,
+      "lat": 17.402653,
+      "lon": 78.462832,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4376803353",
+      "name": "Sakhar Peth Police Station",
+      "nameKn": null,
+      "lat": 17.675869,
+      "lon": 75.912996,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4299434191",
+      "name": "Salem Town Police Station",
+      "nameKn": null,
+      "lat": 11.65394,
+      "lon": 78.160485,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2577231853",
+      "name": "Sampangi Rama Nagar Police Station",
+      "nameKn": null,
+      "lat": 12.963254,
+      "lon": 77.592064,
+      "operator": null,
+      "addr": "Mission Road (Kalinga Rao Road), Bangalore"
+    },
+    {
+      "osmId": "node/1986290198",
+      "name": "Sangareddy Police Station",
+      "nameKn": null,
+      "lat": 17.625176,
+      "lon": 78.082632,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/777386804",
+      "name": "Sanguem Police Station",
+      "nameKn": null,
+      "lat": 15.228436,
+      "lon": 74.154209,
+      "operator": null,
+      "addr": "Sanguem"
+    },
+    {
+      "osmId": "node/966862788",
+      "name": "Sanjayanagar Police station",
+      "nameKn": "ಸಂಜಯನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.03356,
+      "lon": 77.575898,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1124046738",
+      "name": "Sanjeev Reddy Nagar Police Station",
+      "nameKn": null,
+      "lat": 17.440071,
+      "lon": 78.445601,
+      "operator": null,
+      "addr": "SR Nagar, Hyderabad"
+    },
+    {
+      "osmId": "way/316041144",
+      "name": "Sarasvathipuram Police Station",
+      "nameKn": "ಸರಸ್ವತಿಪುರಂ ಪೋಲಿಸ್ ಠಾಣೆ",
+      "lat": 12.301665,
+      "lon": 76.623912,
+      "operator": null,
+      "addr": "Sahukar Chennaiah Road, Mysuru"
+    },
+    {
+      "osmId": "way/1515072402",
+      "name": "Sarjapura Police Station",
+      "nameKn": "ಸರ್ಜಾಪುರ ಪೊಲೀಸ್ ಸ್ಟೇಷನ್",
+      "lat": 12.860643,
+      "lon": 77.783278,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2430227021",
+      "name": "Saroornagar Police Station",
+      "nameKn": null,
+      "lat": 17.368319,
+      "lon": 78.52766,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/9952192183",
+      "name": "Saswad police station",
+      "nameKn": null,
+      "lat": 18.346335,
+      "lon": 74.029881,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6652622185",
+      "name": "Sayeedabad Assistant Commissioner's Police Office",
+      "nameKn": null,
+      "lat": 17.362813,
+      "lon": 78.504011,
+      "operator": "Hyderabad City Police",
+      "addr": "Sayeedabad Main Road, Hyderabad"
+    },
+    {
+      "osmId": "way/623382549",
+      "name": "SC / ST Cell",
+      "nameKn": null,
+      "lat": 15.806464,
+      "lon": 78.042381,
+      "operator": null,
+      "addr": "ccamp, kurnool"
+    },
+    {
+      "osmId": "node/1026508950",
+      "name": "Seshadripuram Police Station",
+      "nameKn": "ಶೇಶಾದ್ರಿಪುರಮ್ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.988128,
+      "lon": 77.574432,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6845945398",
+      "name": "Shahpur Police Station",
+      "nameKn": null,
+      "lat": 15.838159,
+      "lon": 74.517876,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4298510209",
+      "name": "Shahupuri Police Station",
+      "nameKn": null,
+      "lat": 16.703469,
+      "lon": 74.239273,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2242094275",
+      "name": "Shankaranarayana Police Station",
+      "nameKn": "ಶಂಕರನಾರಾಯಣ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.604543,
+      "lon": 74.862516,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1791567417",
+      "name": "Shankarapuram Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.953873,
+      "lon": 77.570101,
+      "operator": null,
+      "addr": "Shankar Matt Road"
+    },
+    {
+      "osmId": "node/4446388122",
+      "name": "Shevapet B 2 Police Station",
+      "nameKn": null,
+      "lat": 11.651475,
+      "lon": 78.152261,
+      "operator": null,
+      "addr": "Shevapet, salem"
+    },
+    {
+      "osmId": "node/4290704789",
+      "name": "Shiroda Police Station",
+      "nameKn": null,
+      "lat": 15.323545,
+      "lon": 74.025853,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8855442280",
+      "name": "Shivaji Chowk Police station",
+      "nameKn": null,
+      "lat": 18.399734,
+      "lon": 76.563593,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/407195172",
+      "name": "Shivaji Nagar Police Station",
+      "nameKn": null,
+      "lat": 16.685505,
+      "lon": 74.458613,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4361537626",
+      "name": "Shivajinagar Police Chowki",
+      "nameKn": null,
+      "lat": 18.387483,
+      "lon": 76.563039,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1157218004",
+      "name": "Shivajinagar Traffic Police Station",
+      "nameKn": null,
+      "lat": 12.987968,
+      "lon": 77.60355,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1242857508",
+      "name": "SI office",
+      "nameKn": null,
+      "lat": 15.352676,
+      "lon": 76.154405,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/131396829",
+      "name": "Siddapura Police Station",
+      "nameKn": "ಸಿದ್ದಾಪುರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.938872,
+      "lon": 77.59238,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13738157633",
+      "name": "sirikonda police station",
+      "nameKn": null,
+      "lat": 18.581093,
+      "lon": 78.454813,
+      "operator": null,
+      "addr": "bheemgal rd, sirikonda"
+    },
+    {
+      "osmId": "way/348159485",
+      "name": "Soladevanahalli Police Station",
+      "nameKn": "ಸೋಲದೇವನಹಳ್ಳಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.093794,
+      "lon": 77.490758,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3732425276",
+      "name": "SP office",
+      "nameKn": null,
+      "lat": 13.312135,
+      "lon": 75.774351,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/511114417",
+      "name": "SP Office",
+      "nameKn": null,
+      "lat": 15.871698,
+      "lon": 74.517055,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/5519287321",
+      "name": "Sp office vikarabad",
+      "nameKn": null,
+      "lat": 17.331339,
+      "lon": 77.916051,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/355647260",
+      "name": "SR Nagar Police Station",
+      "nameKn": null,
+      "lat": 17.441429,
+      "lon": 78.447843,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/271785239",
+      "name": "Srirampura Police Station",
+      "nameKn": "ಶ್ರೀರಾಮಪುರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.99005,
+      "lon": 77.564937,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/363479292",
+      "name": "Subrahmanya Police Station",
+      "nameKn": "ಸುಬ್ರಹ್ಮಣ್ಯ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.667661,
+      "lon": 75.612823,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1370050102",
+      "name": "Subramanyanagar Police Station",
+      "nameKn": "ಸುಬ್ರಹ್ಮಣ್ಯ ನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.003374,
+      "lon": 77.553759,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3155574253",
+      "name": "Sudha Cross Police Station",
+      "nameKn": null,
+      "lat": 15.151467,
+      "lon": 76.900829,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1091543251",
+      "name": "Superintendent of Police",
+      "nameKn": null,
+      "lat": 12.989582,
+      "lon": 77.592027,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4566438291",
+      "name": "Superintendent of police office",
+      "nameKn": null,
+      "lat": 17.328612,
+      "lon": 76.838332,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/443168423",
+      "name": "Superintendent Of Police Solapur District",
+      "nameKn": null,
+      "lat": 17.667939,
+      "lon": 75.906731,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "relation/5386352",
+      "name": "Superintendent of Police, Hassan",
+      "nameKn": null,
+      "lat": 13.005751,
+      "lon": 76.101879,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446385831",
+      "name": "Suramangalam Police Station",
+      "nameKn": null,
+      "lat": 11.670801,
+      "lon": 78.116886,
+      "operator": null,
+      "addr": "Suramangalam, salem"
+    },
+    {
+      "osmId": "node/2473214764",
+      "name": "Surathkal Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ, ಸುರತ್ಕಲ್",
+      "lat": 12.984242,
+      "lon": 74.80232,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13290100261",
+      "name": "Talbeed Police Station",
+      "nameKn": null,
+      "lat": 17.36756,
+      "lon": 74.120859,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/567307050",
+      "name": "Talpona Coastal Security",
+      "nameKn": null,
+      "lat": 14.983237,
+      "lon": 74.039228,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/6840090479",
+      "name": "Tandur Police Station",
+      "nameKn": null,
+      "lat": 17.25757,
+      "lon": 77.588004,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1157549422",
+      "name": "Tappachabutra Police Station",
+      "nameKn": null,
+      "lat": 17.374818,
+      "lon": 78.448434,
+      "operator": null,
+      "addr": "Ambedkar nagar colony, Tappa chabhudra"
+    },
+    {
+      "osmId": "node/4457764089",
+      "name": "Thalaghattapura Police Station",
+      "nameKn": "ತಲಘಟ್ಟಪುರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.868946,
+      "lon": 77.536285,
+      "operator": null,
+      "addr": "Kanakapura Road"
+    },
+    {
+      "osmId": "node/1668672479",
+      "name": "Thalassery police station",
+      "nameKn": null,
+      "lat": 11.74972,
+      "lon": 75.48578,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/880709291",
+      "name": "Thalassery Town police Station",
+      "nameKn": null,
+      "lat": 11.747805,
+      "lon": 75.488665,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3849425857",
+      "name": "Thalassery traffic Police Station",
+      "nameKn": null,
+      "lat": 11.747819,
+      "lon": 75.488663,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1815951935",
+      "name": "Thyagaraja Nagar Police Station",
+      "nameKn": "ತ್ಯಾಗರಾಜನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.929436,
+      "lon": 77.567848,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/691164726",
+      "name": "Tilaknagar Police Station",
+      "nameKn": "ತಿಲಕ್ ನಗರ ಪೋಲಿಸ್ ಟಾಣೆ",
+      "lat": 12.928367,
+      "lon": 77.590569,
+      "operator": null,
+      "addr": "Tilak Nagar Main Road"
+    },
+    {
+      "osmId": "node/4445555334",
+      "name": "Tilakwadi Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ, ತಿಲಕ್ವಾಡಿ",
+      "lat": 15.835939,
+      "lon": 74.501521,
+      "operator": null,
+      "addr": "Guruwar Peth, Tilakwadi, Belagavi, belgaum"
+    },
+    {
+      "osmId": "node/1465640657",
+      "name": "Tiptur Rural Police station",
+      "nameKn": "ತಿಪಟೂರು ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.26089,
+      "lon": 76.460982,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1779028051",
+      "name": "Tirthahalli Police Station",
+      "nameKn": "ತೀರ್ಥಹಳ್ಳಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.698285,
+      "lon": 75.246126,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2473514768",
+      "name": "Tirumalashettyhalli Police Station",
+      "nameKn": null,
+      "lat": 12.987855,
+      "lon": 77.782224,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/12038551386",
+      "name": "Tirupattur Town Police Station",
+      "nameKn": null,
+      "lat": 12.495022,
+      "lon": 78.56748,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4343043789",
+      "name": "Tisk Police Station",
+      "nameKn": null,
+      "lat": 15.4237,
+      "lon": 74.07993,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/810774554",
+      "name": "Tourisam Police Station",
+      "nameKn": null,
+      "lat": 12.38991,
+      "lon": 75.041214,
+      "operator": null,
+      "addr": "Pallikkare beach park, Pallikkare"
+    },
+    {
+      "osmId": "node/13739111501",
+      "name": "Town Police Station",
+      "nameKn": null,
+      "lat": 15.273877,
+      "lon": 76.388813,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13931254173",
+      "name": "Town Police Station",
+      "nameKn": null,
+      "lat": 15.257511,
+      "lon": 74.621174,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/726132672",
+      "name": "Town Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.436326,
+      "lon": 77.728634,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2529253620",
+      "name": "Town Police Station, Gurumitkal",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 16.865303,
+      "lon": 77.389298,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/532877801",
+      "name": "Traffic Police",
+      "nameKn": null,
+      "lat": 11.877043,
+      "lon": 75.371482,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3783584167",
+      "name": "Traffic Police Cabin",
+      "nameKn": null,
+      "lat": 12.956855,
+      "lon": 77.701109,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/623382551",
+      "name": "Traffic Police Control Station",
+      "nameKn": null,
+      "lat": 15.805478,
+      "lon": 78.043523,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13437156185",
+      "name": "traffic police station",
+      "nameKn": null,
+      "lat": 17.480135,
+      "lon": 78.418561,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4447436362",
+      "name": "Traffic Police Station",
+      "nameKn": "ವಿಜಯನಗರ ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.972446,
+      "lon": 77.538668,
+      "operator": null,
+      "addr": "BMTC Building, Vijayanagar Service Road, 8th Main Road, Hoshalli Extension, RPC Layout, Vijayanagar,, Bangalore"
+    },
+    {
+      "osmId": "way/222252171",
+      "name": "Traffic Police Station",
+      "nameKn": "ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 15.857403,
+      "lon": 74.505352,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/253460277",
+      "name": "Traffic Police Station",
+      "nameKn": null,
+      "lat": 17.361609,
+      "lon": 78.557935,
+      "operator": "Andhra Pradesh Police Department",
+      "addr": null
+    },
+    {
+      "osmId": "node/13535866501",
+      "name": "Traffic Police Station Charminar",
+      "nameKn": null,
+      "lat": 17.361835,
+      "lon": 78.475266,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1466678862",
+      "name": "Traffic Police Station Udupi",
+      "nameKn": "ಉಡುಪಿ ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 13.332192,
+      "lon": 74.748124,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1266013820",
+      "name": "Traffice Police Watch Tower",
+      "nameKn": null,
+      "lat": 17.425641,
+      "lon": 78.340686,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2344385363",
+      "name": "Trafic Police Station",
+      "nameKn": null,
+      "lat": 12.727932,
+      "lon": 77.827051,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3506878895",
+      "name": "Tukaram Gate Police Station",
+      "nameKn": null,
+      "lat": 17.445106,
+      "lon": 78.517481,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/68868261",
+      "name": "Tumkur Rural Police Station",
+      "nameKn": "ತುಮಕೂರು ಗ್ರಾಮಂತರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.34235,
+      "lon": 77.106034,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446264859",
+      "name": "Udayagiri Police Station",
+      "nameKn": "ಉದಯಗಿರಿ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.32669,
+      "lon": 76.680945,
+      "operator": null,
+      "addr": "MAHADEVAPURA MAIN ROAD, MYSORE"
+    },
+    {
+      "osmId": "node/11034195146",
+      "name": "Udupi checkpost",
+      "nameKn": null,
+      "lat": 13.939847,
+      "lon": 74.595848,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/134023570",
+      "name": "Udupi Town Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ ಉಡುಪಿ",
+      "lat": 13.330702,
+      "lon": 74.748188,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4445692144",
+      "name": "Udyambag Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.814975,
+      "lon": 74.491224,
+      "operator": null,
+      "addr": "Udyambag, Belagavi, Karnataka, belgaum"
+    },
+    {
+      "osmId": "node/2285774769",
+      "name": "Uppal Police Station",
+      "nameKn": null,
+      "lat": 17.402203,
+      "lon": 78.560227,
+      "operator": null,
+      "addr": "Hyderabad"
+    },
+    {
+      "osmId": "node/4447422294",
+      "name": "Upparpet Traffic Police Station",
+      "nameKn": "ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.974483,
+      "lon": 77.574834,
+      "operator": null,
+      "addr": "Kempe Gowda Circle, Danvanthri Rd, Majestic,, Bengalore"
+    },
+    {
+      "osmId": "way/1030050639",
+      "name": "Upparpet Traffic Police Station",
+      "nameKn": "ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.974519,
+      "lon": 77.574934,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1683107842",
+      "name": "Urwa Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ, ಉರ್ವ",
+      "lat": 12.902239,
+      "lon": 74.835818,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4294142789",
+      "name": "Valpoi Police Station",
+      "nameKn": null,
+      "lat": 15.531692,
+      "lon": 74.138836,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2710723055",
+      "name": "vanasthalipuram police station",
+      "nameKn": null,
+      "lat": 17.332011,
+      "lon": 78.56901,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1450036308",
+      "name": "Varthur Police Station",
+      "nameKn": "ವರ್ತೂರು ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.938025,
+      "lon": 77.746933,
+      "operator": null,
+      "addr": "Varthur Main Road"
+    },
+    {
+      "osmId": "node/4446398757",
+      "name": "Veeranam Police Station",
+      "nameKn": null,
+      "lat": 11.686222,
+      "lon": 78.212865,
+      "operator": "Tamil Nadu Police Department",
+      "addr": "Veeranam, Salem"
+    },
+    {
+      "osmId": "node/7234518631",
+      "name": "Vemula Police Station",
+      "nameKn": null,
+      "lat": 14.371649,
+      "lon": 78.325325,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3761248698",
+      "name": "Vidhana Soudha Police Station",
+      "nameKn": "ವಿಧಾನ ಸೌಧ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.977373,
+      "lon": 77.588436,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2873904101",
+      "name": "Vidyanagar Police Station",
+      "nameKn": "ವಿದ್ಯಾನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 15.364605,
+      "lon": 75.124614,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3630828611",
+      "name": "Vidyaranyapuram Police Station",
+      "nameKn": "ವಿದ್ಯಾರಣ್ಯಪುರಂ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.263648,
+      "lon": 76.644728,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/443546689",
+      "name": "Vijapur Naka Police Station",
+      "nameKn": null,
+      "lat": 17.638787,
+      "lon": 75.900167,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1778917090",
+      "name": "Vijayanagar Police Station",
+      "nameKn": "ವಿಜಯನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.970726,
+      "lon": 77.537725,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1474903179",
+      "name": "Vijayanagara Police Station",
+      "nameKn": "ವಿಜಯನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.33681,
+      "lon": 76.601646,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1238631225",
+      "name": "Vijayanagara Traffic Police Station",
+      "nameKn": "ವಿಜಯನಗರ ಸಂಚಾರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.960648,
+      "lon": 77.54082,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2572851653",
+      "name": "Vijayapura Police Station",
+      "nameKn": "ವಿಜಯಪುರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.294477,
+      "lon": 77.80267,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/1474835635",
+      "name": "Vijaynagar Traffic Police Station",
+      "nameKn": "ವಿಜಯನಗರ ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.973345,
+      "lon": 77.541487,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/3642226046",
+      "name": "Vinobanagara Police Station",
+      "nameKn": "ವಿನೋಭನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.95067,
+      "lon": 75.559904,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/431648235",
+      "name": "Vishrambag Police Station",
+      "nameKn": null,
+      "lat": 16.849093,
+      "lon": 74.595588,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1524427841",
+      "name": "Vitla Police Station",
+      "nameKn": "ವಿಟ್ಲ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.763105,
+      "lon": 75.101214,
+      "operator": null,
+      "addr": "Vitla"
+    },
+    {
+      "osmId": "node/11210335187",
+      "name": "Vivekanand Chowk Police Station",
+      "nameKn": null,
+      "lat": 18.40454,
+      "lon": 76.597787,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1153736764",
+      "name": "Viveknagar Police Station",
+      "nameKn": "ವಿವೇಕನಗರ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.951868,
+      "lon": 77.622351,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/168610366",
+      "name": "Vontikoppal Police Station",
+      "nameKn": "ಒಂಟಿಕೊಪ್ಪಲು ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.326095,
+      "lon": 76.6327,
+      "operator": null,
+      "addr": "Mysuru"
+    },
+    {
+      "osmId": "node/1462686365",
+      "name": "Vyali Kaval Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.001573,
+      "lon": 77.578628,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13617484716",
+      "name": "Wathar Police Station",
+      "nameKn": null,
+      "lat": 17.885212,
+      "lon": 74.140184,
+      "operator": null,
+      "addr": "Wathar Station"
+    },
+    {
+      "osmId": "way/1088209026",
+      "name": "Whitefield Police Station -Office of the Deputy Commisionner",
+      "nameKn": null,
+      "lat": 12.975442,
+      "lon": 77.751139,
+      "operator": null,
+      "addr": "Whitefield Main Road"
+    },
+    {
+      "osmId": "way/136492654",
+      "name": "Whitefield Traffic Police Station",
+      "nameKn": "ಸಂಚಾರ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.994247,
+      "lon": 77.75718,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1307025478",
+      "name": "Wilson Garden Police Station",
+      "nameKn": "ವಿಲ್ಸನ್ ಗಾರ್ಡನ್ ಪೋಲಿಸ್ ಠಾಣೆ",
+      "lat": 12.950184,
+      "lon": 77.59612,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4446403140",
+      "name": "Women Ammapet W 2 Police Station",
+      "nameKn": null,
+      "lat": 11.659062,
+      "lon": 78.181859,
+      "operator": null,
+      "addr": "Ammapettai Bazaar, salem"
+    },
+    {
+      "osmId": "node/5405055071",
+      "name": "Women police station",
+      "nameKn": null,
+      "lat": 17.438243,
+      "lon": 78.363026,
+      "operator": null,
+      "addr": "Greenland Colony"
+    },
+    {
+      "osmId": "node/4446409862",
+      "name": "Women Salem Town W 1 Police Station",
+      "nameKn": null,
+      "lat": 11.654013,
+      "lon": 78.160101,
+      "operator": null,
+      "addr": "Salem H O, Salem"
+    },
+    {
+      "osmId": "node/1815951927",
+      "name": "Women's Police Station",
+      "nameKn": "ಮಹಿಳಾ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "lat": 12.929227,
+      "lon": 77.567851,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/4939636754",
+      "name": "Women's Police Station",
+      "nameKn": "ಮಹಿಳಾ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.002778,
+      "lon": 76.107617,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/2283064016",
+      "name": "Yadgir Urban Police Station",
+      "nameKn": "ನಗರ ಠಾಣೆ ಆರಕ್ಷಕ",
+      "lat": 16.771593,
+      "lon": 77.137887,
+      "operator": null,
+      "addr": "Gandhi Chowk"
+    },
+    {
+      "osmId": "way/774716173",
+      "name": "Yelahanka Police Station",
+      "nameKn": "ಯಲಹಂಕ ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.095358,
+      "lon": 77.59381,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1234907996",
+      "name": "Yelavala Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 12.359572,
+      "lon": 76.541199,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/13337897439",
+      "name": "Yercaud Police Station",
+      "nameKn": null,
+      "lat": 11.774331,
+      "lon": 78.207721,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "way/1087700050",
+      "name": "Yeshwantpura Police Station",
+      "nameKn": "ಆರಕ್ಷಕ ಠಾಣೆ",
+      "lat": 13.017886,
+      "lon": 77.558418,
+      "operator": null,
+      "addr": null
+    },
+    {
+      "osmId": "node/8072159040",
+      "name": "ریان بازار تھانہ",
+      "nameKn": null,
+      "lat": 17.361747,
+      "lon": 78.488192,
+      "operator": "Hyderbad City Police",
+      "addr": "Hyderabad"
+    },
+    {
+      "osmId": "node/8065109654",
+      "name": "سعیدآباد تھانہ",
+      "nameKn": null,
+      "lat": 17.36207,
+      "lon": 78.509166,
+      "operator": "Hyderabad City Police",
+      "addr": "Hyderabad"
+    },
+    {
+      "osmId": "node/8065642527",
+      "name": "کامتی پورہ تھانہ",
+      "nameKn": null,
+      "lat": 17.355979,
+      "lon": 78.460165,
+      "operator": "Hyderbad City Police",
+      "addr": "Hyderabad"
+    },
+    {
+      "osmId": "node/8072232301",
+      "name": "میر چوک تھانہ",
+      "nameKn": null,
+      "lat": 17.363619,
+      "lon": 78.480489,
+      "operator": "Hyderbad City Police",
+      "addr": "Hyderabad"
+    },
+    {
+      "osmId": "node/6778997140",
+      "name": "ಜಿಲ್ಲಾ ಸಶಸ್ತ್ರ ಮೀಸಲು ಪಡೆ",
+      "nameKn": null,
+      "lat": 12.518443,
+      "lon": 76.883762,
+      "operator": null,
+      "addr": null
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "ksp-crime-intelligence",
+  "version": "1.0.0",
+  "description": "KSP Conversational Crime Intelligence Platform",
+  "main": "server/index.js",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "backend": "node server/index.js",
+    "seed": "node server/fir/seed.js --force",
+    "fetch:police": "node server/scripts/fetchOverpassPolice.js",
+    "prepare:hf": "node server/scripts/prepareHfDataset.js",
+    "dev": "next dev --port 3001",
+    "build": "next build",
+    "serve": "next start --port 3001"
+  },
+  "dependencies": {
+    "@google/genai": "^0.14.1",
+    "better-sqlite3": "^11.1.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "leaflet": "^1.9.4",
+    "leaflet.heat": "^0.2.0",
+    "lucide-react": "^0.364.0",
+    "multer": "^1.4.5-lts.1",
+    "next": "^16.2.3",
+    "pdf-parse": "^1.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.12.7",
+    "socket.io": "^4.7.5",
+    "socket.io-client": "^4.7.5",
+    "sql.js": "^1.12.0",
+    "uuid": "^10.0.0",
+    "zustand": "^4.4.7"
+  }
+}
